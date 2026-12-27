@@ -13,3 +13,6 @@ Kod panelu: app/. Silnik: engine/. W assets/handoff/ znajdują się film V7, źr
 Panel Next.js: `npm install`, `npm run dev`. Sprawdź najpierw `python3 engine/factory.py status`; nie włączaj STORY_LEGACY_RENDER. Podgląd uruchamiaj prywatnie, panel nie posiada logowania. Kontynuuj dopiero po zrozumieniu dokumentacji.
 
 Stan: prototyp, nie gotowy system; zachowaj V5/V7 jako materiał porównawczy. Nie zakładaj komercyjnych praw do cudzych modeli; respektuj manifesty licencji.
+
+## Duże pliki
+Z powodu limitu transferu pojedyncze duże archiwa i filmy zapisano w częściach `.part-001`, `.part-002` itd. Po sklonowaniu repozytorium wykonaj `python3 restore-handoff-assets.py`. Skrypt odtwarza oryginalne pliki i sprawdza każdą sumę SHA-256. Szczegóły w `assets/handoff/large-files.json`. Żaden duży plik nie jest zawartościowo pominięty.

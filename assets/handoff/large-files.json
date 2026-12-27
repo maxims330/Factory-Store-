@@ -1,0 +1,143 @@
+[
+  {
+    "path": "assets/handoff/Bilet-w-jedna-strone-V7.mp4",
+    "size": 18687664,
+    "sha256": "b9da4eacf65ef3865e4745785d198ac1d15fb0d69d6951f3f05cbb1dd1f99a4c",
+    "parts": [
+      {
+        "path": "assets/handoff/Bilet-w-jedna-strone-V7.mp4.part-001",
+        "size": 10485760,
+        "sha256": "14f43dc3ba806a3cee697067323fea8923270e5fa1e19918adf3e100522b0e73"
+      },
+      {
+        "path": "assets/handoff/Bilet-w-jedna-strone-V7.mp4.part-002",
+        "size": 8201904,
+        "sha256": "24ce00c61fe63d9ac7c01481d0ad4a74a776138fd1218cfb17f4d3632033f6a5"
+      }
+    ]
+  },
+  {
+    "path": "assets/handoff/Story-Factory-V7-system.zip",
+    "size": 17612995,
+    "sha256": "6251f9184a60248566a51ac8971ed9a254e680933b9233dcb447a134de42d377",
+    "parts": [
+      {
+        "path": "assets/handoff/Story-Factory-V7-system.zip.part-001",
+        "size": 10485760,
+        "sha256": "fc751208d72540e1bd5778bdd11ab4ccd9c09935afde7b3a5e5204fd5a8e0a73"
+      },
+      {
+        "path": "assets/handoff/Story-Factory-V7-system.zip.part-002",
+        "size": 7127235,
+        "sha256": "6e5769a566c977ab05919f7ca38ae356de39045128a575d9c2385a74b38ab66d"
+      }
+    ]
+  },
+  {
+    "path": "assets/handoff/history/Bilet-w-jedna-strone-V5.mp4",
+    "size": 13115222,
+    "sha256": "3e87ce6eca76e61d42c18db71aa31669afd6b98f69215441eb42de2c94c41f99",
+    "parts": [
+      {
+        "path": "assets/handoff/history/Bilet-w-jedna-strone-V5.mp4.part-001",
+        "size": 10485760,
+        "sha256": "b6a692b78e3aa277003e6803ea66c663edf4ba74e9b4f99a61f95ef1d5d14a39"
+      },
+      {
+        "path": "assets/handoff/history/Bilet-w-jedna-strone-V5.mp4.part-002",
+        "size": 2629462,
+        "sha256": "973396418c165f152422bfe244697ad4b68640f240d3226ec64758b060ae433a"
+      }
+    ]
+  },
+  {
+    "path": "assets/handoff/history/Story-Factory-V4-draft.zip",
+    "size": 11574275,
+    "sha256": "464d5f5f9c7eb221371244ce5c0602bcd79968dbd16c6cc0464627abf2eed321",
+    "parts": [
+      {
+        "path": "assets/handoff/history/Story-Factory-V4-draft.zip.part-001",
+        "size": 10485760,
+        "sha256": "06f0c0f12aabbdbbcbbb7aa6cd67151a2ebaf802dcef1ecc9403cc8e1963372d"
+      },
+      {
+        "path": "assets/handoff/history/Story-Factory-V4-draft.zip.part-002",
+        "size": 1088515,
+        "sha256": "e8c370f1dbb4b18d2b6630fa6c7e85a954267900581c3fa72d3cf3176f9bd00b"
+      }
+    ]
+  },
+  {
+    "path": "assets/handoff/history/ost-miejsce-pl.mp4",
+    "size": 18730578,
+    "sha256": "24001971d79e213267381c350629c3d9cb4a572a6adcd74030c706e653964b24",
+    "parts": [
+      {
+        "path": "assets/handoff/history/ost-miejsce-pl.mp4.part-001",
+        "size": 10485760,
+        "sha256": "70df4948d3ce3eef1b971e0c1f3535584b53f27ba5f2271d54b581b728c045ce"
+      },
+      {
+        "path": "assets/handoff/history/ost-miejsce-pl.mp4.part-002",
+        "size": 8244818,
+        "sha256": "d20dcce8081864c588f19e3b41a4083306a5076977b9303f991705fb601f0592"
+      }
+    ]
+  },
+  {
+    "path": "assets/handoff/history/ostatnie-miejsce-pl-v2-szkic.mp4",
+    "size": 27319541,
+    "sha256": "3aeed748dc41da3da5f570f6693d92be7d2396fe1929cf3ae25e75cc6c474947",
+    "parts": [
+      {
+        "path": "assets/handoff/history/ostatnie-miejsce-pl-v2-szkic.mp4.part-001",
+        "size": 10485760,
+        "sha256": "531bd0ac30b21425434e65d70895a17111add8adabfae7cc1ad27979dfd4ebd0"
+      },
+      {
+        "path": "assets/handoff/history/ostatnie-miejsce-pl-v2-szkic.mp4.part-002",
+        "size": 10485760,
+        "sha256": "f9525e57a42c91a6844adf248d5839ae44acde47fa8f1b91081f629958c2fa90"
+      },
+      {
+        "path": "assets/handoff/history/ostatnie-miejsce-pl-v2-szkic.mp4.part-003",
+        "size": 6348021,
+        "sha256": "591c28463e4a11e8a04db3d8b952b25242447f75cd9ea064846c9c7a8abb4899"
+      }
+    ]
+  },
+  {
+    "path": "assets/handoff/history/ostatnie-miejsce-pl-v3-szkic.mp4",
+    "size": 20732508,
+    "sha256": "e34f43b82b2712521c0072e4678239cbee3c4959e339bf6013febf1efca97e1d",
+    "parts": [
+      {
+        "path": "assets/handoff/history/ostatnie-miejsce-pl-v3-szkic.mp4.part-001",
+        "size": 10485760,
+        "sha256": "c52f11fa0422e402e7548904fb9e8884310cfc29e777d98dd805e03df100a057"
+      },
+      {
+        "path": "assets/handoff/history/ostatnie-miejsce-pl-v3-szkic.mp4.part-002",
+        "size": 10246748,
+        "sha256": "4faceb104700a561c8953d7f4c6c9cf912c9cfd3bccd3c9b8fd5d19dcb7c2971"
+      }
+    ]
+  },
+  {
+    "path": "assets/handoff/studio.zip",
+    "size": 17214169,
+    "sha256": "070b417fa865f94c19003ac012572351bb9d5c7d5a1b9c5d479341096c65c14c",
+    "parts": [
+      {
+        "path": "assets/handoff/studio.zip.part-001",
+        "size": 10485760,
+        "sha256": "2fe6af57e65aac27777e2f107047c5b2e873451f496f4496c3be19a0a2f30b86"
+      },
+      {
+        "path": "assets/handoff/studio.zip.part-002",
+        "size": 6728409,
+        "sha256": "106be44d5f377607fde4b0f95ffb7a9e71a3772c124f40767a99527aff2eefbc"
+      }
+    ]
+  }
+]

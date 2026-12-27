@@ -1,0 +1,110 @@
+{
+  "title": "Bilet w jedną stronę",
+  "language": "pl",
+  "status": "script_locked",
+  "characters": {
+    "Kuba": "brat, ciemnozielona bluza, ciemnobrązowe włosy",
+    "Ola": "siostra bliźniaczka, bordowa bluza, brązowe włosy",
+    "Konduktor": "granatowy mundur"
+  },
+  "scenes": [
+    {
+      "speaker": "Kuba",
+      "text": "Razem z siostrą mieliśmy wrócić z Warszawy do domu. W nocnym pociągu zostało jedno miejsce.",
+      "action": "Kuba i Ola stoją pod tablicą OSTATNIE MIEJSCE; Ola trzyma ostatni dostępny bilet.",
+      "id": "line-01",
+      "emotion": "ciekawość",
+      "camera": "plan narracyjny",
+      "mouth": "speaker-driven"
+    },
+    {
+      "speaker": "Ola",
+      "text": "Kuba, wsiadaj. Jutro wrócę do domu. Noc spędzę u cioci.",
+      "action": "Ola podaje bratu ostatni bilet; Kuba waha się przed otwartymi drzwiami. Ola zostaje u cioci w Warszawie.",
+      "id": "line-02",
+      "emotion": "uspokojenie",
+      "camera": "zbliżenie na emocje",
+      "mouth": "speaker-driven"
+    },
+    {
+      "speaker": "Konduktor",
+      "text": "Cena tego biletu to wszystkie wspomnienia o osobie, którą zostawiasz na peronie.",
+      "action": "Konduktor pokazuje napis na bilecie; Kuba patrzy z niedowierzaniem.",
+      "id": "line-03",
+      "emotion": "tajemniczy spokój",
+      "camera": "plan narracyjny",
+      "mouth": "speaker-driven"
+    },
+    {
+      "speaker": "Kuba",
+      "text": "Myślałem, że to żart. Skasował mój bilet. Pociąg ruszył, a mi zakręciło się w głowie.",
+      "action": "Konduktor kasuje bilet; światła peronu przesuwają się za oknem, Kuba łapie się za głowę.",
+      "id": "line-04",
+      "emotion": "zaskoczenie",
+      "camera": "plan narracyjny",
+      "mouth": "speaker-driven"
+    },
+    {
+      "speaker": "Ola",
+      "text": "Kuba? To ja, Ola. Dotarłeś już do domu?",
+      "action": "O świcie Kuba dociera do domu. Telefon dzwoni, na ekranie OLA. Kuba odbiera.",
+      "id": "line-05",
+      "emotion": "troska",
+      "camera": "plan narracyjny",
+      "mouth": "speaker-driven"
+    },
+    {
+      "speaker": "Kuba",
+      "text": "Ale kim ty jesteś? Nie znam cię.",
+      "action": "Kuba patrzy na telefon, zdezorientowany.",
+      "id": "line-06",
+      "emotion": "zdziwienie",
+      "camera": "zbliżenie na emocje",
+      "mouth": "speaker-driven"
+    },
+    {
+      "speaker": "Kuba",
+      "text": "Na biurku stała ramka ze zdjęciem. Mama napisała: Kuba i Ola, moje dzieci.",
+      "action": "Kuba odwraca ramkę z fotografią; podpis MOJE BLIŹNIAKI pojawia się wyraźnie.",
+      "id": "line-07",
+      "emotion": "odkrycie",
+      "camera": "plan narracyjny",
+      "mouth": "speaker-driven"
+    },
+    {
+      "speaker": "Kuba",
+      "text": "Wtedy zrozumiałem cenę biletu. Pociąg zabrał mi wszystkie wspomnienia o siostrze.",
+      "action": "Kuba trzyma zdjęcie, telefon wciąż dzwoni; zbliżenie na zmartwioną twarz.",
+      "id": "line-08",
+      "emotion": "smutek",
+      "camera": "zbliżenie na emocje",
+      "mouth": "speaker-driven"
+    },
+    {
+      "speaker": "Kuba",
+      "text": "Ola wróciła po południu. Obejrzeliśmy rodzinny album. Starych wspomnień nie odzyskałem. Ale razem mogliśmy tworzyć nowe.",
+      "action": "Ola wraca bezpiecznie do domu. Bliźniaki siadają razem przy albumie i uśmiechają się.",
+      "id": "line-09",
+      "emotion": "otucha",
+      "camera": "zbliżenie na emocje",
+      "mouth": "speaker-driven"
+    }
+  ],
+  "series": "Klockowy Paradoks",
+  "episode": 1,
+  "episode_id": "pl-bilet-w-jedna-strone-v5",
+  "audience": "family-friendly",
+  "previous_episode": null,
+  "continuity": {
+    "before": {
+      "Kuba": "pamięta Olę",
+      "Ola": "ufa Kubie"
+    },
+    "after": {
+      "Kuba": "utracił stare wspomnienia o Oli, ale odzyskał więź przez nowe wspomnienia",
+      "Ola": "wróciła bezpiecznie do domu",
+      "bilet": "pozostał dowodem reguły pociągu"
+    },
+    "next_episode_seed": "Kuba i Ola razem odkrywają pochodzenie biletu; stan pamięci nie resetuje się bez wyjaśnienia."
+  }
+}

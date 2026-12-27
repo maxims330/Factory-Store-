@@ -1,0 +1,1563 @@
+[
+ {
+  "id": "floor-42",
+  "title": "A Train Stopped at My Window. I Live on the 42nd Floor.",
+  "caption": "Only two people knew that knock. Would you have opened the window? 🚆 #AnimatedShort #PlotTwist #Mystery",
+  "style": 0,
+  "master": "42.m4a",
+  "lines": [
+   [
+    0.1,
+    3.8,
+    "At three in the morning, a train pulled up to my bedroom window."
+   ],
+   [
+    4.15,
+    6.35,
+    "I live on the forty-second floor."
+   ],
+   [
+    6.9,
+    10.3,
+    "My little brother was standing inside."
+   ],
+   [
+    10.55,
+    13.55,
+    "He'd been missing for two years."
+   ],
+   [
+    14.05,
+    15.95,
+    "Then he did our secret knock."
+   ],
+   [
+    16.35,
+    17.55,
+    "Two quick taps."
+   ],
+   [
+    18.4,
+    19.7,
+    "One slow one."
+   ],
+   [
+    20.65,
+    22,
+    "I climbed aboard."
+   ],
+   [
+    22.35,
+    25.15,
+    "Somehow, he was taller than me."
+   ],
+   [
+    25.5,
+    28.55,
+    "He pointed at the screen above the doors."
+   ],
+   [
+    29.2,
+    30.75,
+    "Missing passenger."
+   ],
+   [
+    31.3,
+    33.4,
+    "And that was my face."
+   ],
+   [
+    34.1,
+    36.6,
+    "I thought it was a mistake."
+   ],
+   [
+    36.9,
+    40.5,
+    "Then we pulled away, and I saw my building."
+   ],
+   [
+    41.35,
+    43.25,
+    "There was no building."
+   ],
+   [
+    44,
+    47.1,
+    "Just my bedroom, floating in the dark."
+   ],
+   [
+    47.4,
+    49.8,
+    "Behind it, hundreds more."
+   ],
+   [
+    50.05,
+    52.7,
+    "Someone waiting at every window."
+   ],
+   [
+    53,
+    56.15,
+    "I asked him how he knew which one was mine."
+   ],
+   [
+    56.65,
+    58.4,
+    "He just showed me his hands."
+   ],
+   [
+    58.95,
+    61.65,
+    "Every knuckle was wrapped in bandages."
+   ],
+   [
+    62.05,
+    65.1,
+    "He'd knocked on every single window."
+   ],
+   [
+    65.6,
+    69.65,
+    "So at the next one, I did the knocking."
+   ]
+  ],
+  "cuts": [
+   [
+    0,
+    0
+   ],
+   [
+    3.96,
+    1,
+    "42"
+   ],
+   [
+    6.7,
+    2
+   ],
+   [
+    10.49,
+    3
+   ],
+   [
+    13.74,
+    4
+   ],
+   [
+    16.18,
+    5
+   ],
+   [
+    20.2,
+    6
+   ],
+   [
+    22.24,
+    7
+   ],
+   [
+    25.43,
+    8
+   ],
+   [
+    28.82,
+    9,
+    "MISSING"
+   ],
+   [
+    31.13,
+    10,
+    "MISSING"
+   ],
+   [
+    33.75,
+    14
+   ],
+   [
+    36.78,
+    11
+   ],
+   [
+    38.66,
+    12
+   ],
+   [
+    41.18,
+    13
+   ],
+   [
+    47.26,
+    15
+   ],
+   [
+    50,
+    20
+   ],
+   [
+    52.92,
+    16
+   ],
+   [
+    56.42,
+    17
+   ],
+   [
+    58.78,
+    18
+   ],
+   [
+    61.94,
+    15
+   ],
+   [
+    65.39,
+    22
+   ],
+   [
+    66.94,
+    3
+   ],
+   [
+    68.24,
+    19
+   ],
+   [
+    72,
+    0
+   ]
+  ],
+  "duration": 72,
+  "phrases": [
+   [
+    0.09,
+    1.42,
+    "At three in the morning,"
+   ],
+   [
+    1.59,
+    2.77,
+    "a train pulled up"
+   ],
+   [
+    2.77,
+    3.8,
+    "to my bedroom window."
+   ],
+   [
+    4.12,
+    4.99,
+    "I live on the"
+   ],
+   [
+    4.99,
+    6.45,
+    "forty-second floor."
+   ],
+   [
+    6.88,
+    8.17,
+    "My little brother"
+   ],
+   [
+    8.26,
+    9.37,
+    "was standing"
+   ],
+   [
+    9.37,
+    10.36,
+    "inside."
+   ],
+   [
+    10.49,
+    11.31,
+    "He'd been"
+   ],
+   [
+    11.31,
+    12.12,
+    "missing for"
+   ],
+   [
+    12.12,
+    13.55,
+    "two years."
+   ],
+   [
+    13.97,
+    14.74,
+    "Then he did"
+   ],
+   [
+    14.74,
+    16,
+    "our secret knock."
+   ],
+   [
+    16.27,
+    17.58,
+    "Two quick taps."
+   ],
+   [
+    18.26,
+    19.77,
+    "One slow one."
+   ],
+   [
+    20.54,
+    22,
+    "I climbed aboard."
+   ],
+   [
+    22.29,
+    23.42,
+    "Somehow,"
+   ],
+   [
+    23.46,
+    24.45,
+    "he was taller"
+   ],
+   [
+    24.45,
+    25.22,
+    "than me."
+   ],
+   [
+    25.49,
+    26.61,
+    "He pointed at"
+   ],
+   [
+    26.61,
+    27.44,
+    "the screen"
+   ],
+   [
+    27.44,
+    28.59,
+    "above the doors."
+   ],
+   [
+    29.1,
+    30.77,
+    "Missing passenger."
+   ],
+   [
+    31.25,
+    32.2,
+    "And that"
+   ],
+   [
+    32.2,
+    33.52,
+    "was my face."
+   ],
+   [
+    34.03,
+    34.99,
+    "I thought"
+   ],
+   [
+    35.06,
+    36.63,
+    "it was a mistake."
+   ],
+   [
+    36.83,
+    38.67,
+    "Then we pulled away,"
+   ],
+   [
+    38.8,
+    39.51,
+    "and I saw"
+   ],
+   [
+    39.51,
+    40.59,
+    "my building."
+   ],
+   [
+    41.29,
+    42.23,
+    "There was"
+   ],
+   [
+    42.23,
+    43.42,
+    "no building."
+   ],
+   [
+    43.9,
+    45.46,
+    "Just my bedroom,"
+   ],
+   [
+    45.46,
+    47.11,
+    "floating in the dark."
+   ],
+   [
+    47.34,
+    48.56,
+    "Behind it,"
+   ],
+   [
+    48.56,
+    49.84,
+    "hundreds more."
+   ],
+   [
+    50,
+    51.25,
+    "Someone waiting"
+   ],
+   [
+    51.25,
+    52.74,
+    "at every window."
+   ],
+   [
+    52.98,
+    54,
+    "I asked him"
+   ],
+   [
+    54,
+    54.86,
+    "how he knew"
+   ],
+   [
+    54.86,
+    56.15,
+    "which one was mine."
+   ],
+   [
+    56.59,
+    57.56,
+    "He just showed me"
+   ],
+   [
+    57.56,
+    58.4,
+    "his hands."
+   ],
+   [
+    58.89,
+    59.93,
+    "Every knuckle"
+   ],
+   [
+    59.93,
+    60.68,
+    "was wrapped"
+   ],
+   [
+    60.68,
+    61.78,
+    "in bandages."
+   ],
+   [
+    62,
+    63.26,
+    "He'd knocked on"
+   ],
+   [
+    63.26,
+    64.21,
+    "every single"
+   ],
+   [
+    64.21,
+    65.11,
+    "window."
+   ],
+   [
+    65.56,
+    66.94,
+    "So at the next one,"
+   ],
+   [
+    67.36,
+    68.33,
+    "I did"
+   ],
+   [
+    68.33,
+    69.77,
+    "the knocking."
+   ]
+  ]
+ },
+ {
+  "id": "one-seat",
+  "title": "The Last Seat on the Midnight Train",
+  "caption": "She left me the only seat. Now I know why. Who would you take with you? #AnimatedShort #Mystery #ShortFilm",
+  "style": 1,
+  "master": "seat.m4a",
+  "duration": 34,
+  "lines": [
+   [
+    0.1,
+    2.95,
+    "The last train home had one seat left."
+   ],
+   [
+    3.22,
+    5.55,
+    "Two of us were still waiting."
+   ],
+   [
+    5.87,
+    8.48,
+    "The girl across from me just smiled."
+   ],
+   [
+    8.65,
+    10.36,
+    "Go ahead, she said."
+   ],
+   [
+    10.78,
+    13.43,
+    "I got on. The doors closed."
+   ],
+   [
+    13.88,
+    16.3,
+    "Then I saw the price of the ticket."
+   ],
+   [
+    16.65,
+    18.42,
+    "One memory."
+   ],
+   [
+    18.8,
+    21.25,
+    "I tried to remember her name."
+   ],
+   [
+    21.52,
+    23.3,
+    "I couldn't."
+   ],
+   [
+    23.74,
+    26.28,
+    "But when I got home that morning,"
+   ],
+   [
+    26.5,
+    28.59,
+    "I found a photo of us."
+   ],
+   [
+    29.1,
+    30.9,
+    "Same birthday cake."
+   ],
+   [
+    31.68,
+    33.28,
+    "Same birthday."
+   ]
+  ],
+  "cuts": [
+   [
+    0,
+    24
+   ],
+   [
+    3.1,
+    25
+   ],
+   [
+    5.76,
+    26
+   ],
+   [
+    8.57,
+    27
+   ],
+   [
+    10.59,
+    6
+   ],
+   [
+    13.62,
+    14
+   ],
+   [
+    16.44,
+    9,
+    "MEMORY"
+   ],
+   [
+    18.55,
+    11
+   ],
+   [
+    21.41,
+    12
+   ],
+   [
+    23.6,
+    1,
+    "10"
+   ],
+   [
+    26.41,
+    28
+   ],
+   [
+    29,
+    29
+   ],
+   [
+    31.41,
+    30
+   ],
+   [
+    34,
+    0
+   ]
+  ],
+  "phrases": [
+   [
+    0.06,
+    1.47,
+    "The last train home"
+   ],
+   [
+    1.47,
+    2.92,
+    "had one seat left."
+   ],
+   [
+    3.14,
+    4.02,
+    "Two of us"
+   ],
+   [
+    4.02,
+    5.63,
+    "were still waiting."
+   ],
+   [
+    5.8,
+    7.2,
+    "The girl across from me"
+   ],
+   [
+    7.2,
+    8.55,
+    "just smiled."
+   ],
+   [
+    8.6,
+    9.43,
+    "Go ahead,"
+   ],
+   [
+    9.56,
+    10.45,
+    "she said."
+   ],
+   [
+    10.74,
+    11.75,
+    "I got on."
+   ],
+   [
+    11.89,
+    13.41,
+    "The doors closed."
+   ],
+   [
+    13.81,
+    14.76,
+    "Then I saw"
+   ],
+   [
+    14.76,
+    15.46,
+    "the price"
+   ],
+   [
+    15.46,
+    16.33,
+    "of the ticket."
+   ],
+   [
+    16.55,
+    18.43,
+    "One memory."
+   ],
+   [
+    18.72,
+    19.64,
+    "I tried to"
+   ],
+   [
+    19.64,
+    21.33,
+    "remember her name."
+   ],
+   [
+    21.5,
+    23.38,
+    "I couldn't."
+   ],
+   [
+    23.63,
+    24.45,
+    "But when"
+   ],
+   [
+    24.45,
+    25.24,
+    "I got home"
+   ],
+   [
+    25.24,
+    26.38,
+    "that morning,"
+   ],
+   [
+    26.44,
+    27.21,
+    "I found"
+   ],
+   [
+    27.21,
+    28.7,
+    "a photo of us."
+   ],
+   [
+    29,
+    30.99,
+    "Same birthday cake."
+   ],
+   [
+    31.64,
+    33.72,
+    "Same birthday."
+   ]
+  ]
+ },
+ {
+  "id": "tomorrow",
+  "style": 2,
+  "title": "The Screen Knew My Next Mistake",
+  "caption": "If you could see one word from tomorrow, what would you ask for? #AnimatedShort #Mystery",
+  "lines": [
+   [
+    0.09,
+    2.8,
+    "The screen on the train said sorry."
+   ],
+   [
+    3.04,
+    5.75,
+    "I thought it meant we were late."
+   ],
+   [
+    5.99,
+    8.7,
+    "But the train was right on time."
+   ],
+   [
+    8.94,
+    12.36,
+    "Then I saw my best friend on the platform."
+   ],
+   [
+    12.6,
+    14.95,
+    "We hadn't spoken since our fight."
+   ],
+   [
+    15.19,
+    17.18,
+    "She looked straight through me."
+   ],
+   [
+    17.42,
+    19.77,
+    "I almost let the doors close."
+   ],
+   [
+    20.01,
+    22,
+    "Then the screen blinked again."
+   ],
+   [
+    22.24,
+    24.95,
+    "I stepped out and said it first."
+   ],
+   [
+    25.19,
+    27.18,
+    "The train could finally leave."
+   ]
+  ],
+  "cuts": [
+   [
+    0,
+    9,
+    "SORRY"
+   ],
+   [
+    2.95,
+    11
+   ],
+   [
+    5.9,
+    24
+   ],
+   [
+    8.85,
+    25
+   ],
+   [
+    12.51,
+    14
+   ],
+   [
+    15.1,
+    26
+   ],
+   [
+    17.33,
+    6
+   ],
+   [
+    19.92,
+    9,
+    "SORRY"
+   ],
+   [
+    22.15,
+    27
+   ],
+   [
+    25.1,
+    23
+   ],
+   [
+    28,
+    0
+   ]
+  ],
+  "duration": 28
+ },
+ {
+  "id": "window-ten",
+  "style": 3,
+  "title": "Who Lives in Window Ten?",
+  "caption": "Count the windows. Which one would you check first? #AnimatedShort #Mystery",
+  "lines": [
+   [
+    0.09,
+    3.15,
+    "Everyone on my street lives in the sky."
+   ],
+   [
+    3.39,
+    5.02,
+    "We're in window ten."
+   ],
+   [
+    5.26,
+    7.97,
+    "My neighbor across the gap never sleeps."
+   ],
+   [
+    8.21,
+    9.67,
+    "Neither do I."
+   ],
+   [
+    9.91,
+    12.62,
+    "Every night we wave to each other."
+   ],
+   [
+    12.86,
+    15.21,
+    "Last night her room went dark."
+   ],
+   [
+    15.45,
+    18.16,
+    "I spent hours trying to find her."
+   ],
+   [
+    18.4,
+    20.39,
+    "Then somebody tapped my shoulder."
+   ],
+   [
+    20.63,
+    23.34,
+    "She'd been on the train all night."
+   ],
+   [
+    23.58,
+    25.04,
+    "Looking for me."
+   ]
+  ],
+  "cuts": [
+   [
+    0,
+    15
+   ],
+   [
+    3.3,
+    1,
+    "10"
+   ],
+   [
+    5.17,
+    20
+   ],
+   [
+    8.12,
+    3
+   ],
+   [
+    9.82,
+    21
+   ],
+   [
+    12.77,
+    13
+   ],
+   [
+    15.36,
+    14
+   ],
+   [
+    18.31,
+    25
+   ],
+   [
+    20.54,
+    26
+   ],
+   [
+    23.49,
+    27
+   ],
+   [
+    26,
+    0
+   ]
+  ],
+  "duration": 26
+ },
+ {
+  "id": "last-shift",
+  "style": 4,
+  "title": "The Midnight Train Has No Driver",
+  "caption": "He rode that train for forty years. Today he got off. #AnimatedShort #Mystery",
+  "lines": [
+   [
+    0.09,
+    2.8,
+    "My brother was the last train driver."
+   ],
+   [
+    3.04,
+    6.1,
+    "He said his shift would end at sunrise."
+   ],
+   [
+    6.34,
+    9.05,
+    "I rode beside him for six hours."
+   ],
+   [
+    9.29,
+    10.75,
+    "Then six days."
+   ],
+   [
+    10.99,
+    12.62,
+    "He hadn't slept once."
+   ],
+   [
+    12.86,
+    14.49,
+    "Finally he pointed outside."
+   ],
+   [
+    14.73,
+    18.15,
+    "A tiny lamp was on in an empty room."
+   ],
+   [
+    18.39,
+    20.74,
+    "He thought it was the sun."
+   ],
+   [
+    20.98,
+    22.61,
+    "I didn't correct him."
+   ],
+   [
+    22.85,
+    24.48,
+    "I took his shift."
+   ]
+  ],
+  "cuts": [
+   [
+    0,
+    24
+   ],
+   [
+    2.95,
+    22
+   ],
+   [
+    6.25,
+    12
+   ],
+   [
+    9.2,
+    15
+   ],
+   [
+    10.9,
+    7
+   ],
+   [
+    12.77,
+    8
+   ],
+   [
+    14.64,
+    13
+   ],
+   [
+    18.3,
+    16
+   ],
+   [
+    20.89,
+    17
+   ],
+   [
+    22.76,
+    6
+   ],
+   [
+    25,
+    0
+   ]
+  ],
+  "duration": 25
+ },
+ {
+  "id": "photo",
+  "style": 1,
+  "title": "I Found a Picture of Tomorrow",
+  "caption": "The camera caught something we missed. #AnimatedShort #Mystery",
+  "lines": [
+   [
+    0.09,
+    3.15,
+    "My sister found a photo from our birthday."
+   ],
+   [
+    3.39,
+    5.02,
+    "Two candles. Chocolate cake."
+   ],
+   [
+    5.26,
+    7.97,
+    "The problem was our birthday was tomorrow."
+   ],
+   [
+    8.21,
+    10.92,
+    "We decided to spend the day outside."
+   ],
+   [
+    11.16,
+    12.79,
+    "No cameras. No cake."
+   ],
+   [
+    13.03,
+    16.09,
+    "We caught the first train out of town."
+   ],
+   [
+    16.33,
+    18.68,
+    "At midnight I checked the picture."
+   ],
+   [
+    18.92,
+    21.63,
+    "The two of us were still there."
+   ],
+   [
+    21.87,
+    24.58,
+    "But so was someone at the window."
+   ]
+  ],
+  "cuts": [
+   [
+    0,
+    28
+   ],
+   [
+    3.3,
+    29
+   ],
+   [
+    5.17,
+    14
+   ],
+   [
+    8.12,
+    25
+   ],
+   [
+    11.07,
+    26
+   ],
+   [
+    12.94,
+    24
+   ],
+   [
+    16.24,
+    11
+   ],
+   [
+    18.83,
+    30
+   ],
+   [
+    21.78,
+    20
+   ],
+   [
+    25,
+    0
+   ]
+  ],
+  "duration": 25
+ },
+ {
+  "id": "one-rule",
+  "style": 2,
+  "title": "The Last Passenger Gets a Wish",
+  "caption": "What would you have wished for? #AnimatedShort #Mystery",
+  "lines": [
+   [
+    0.09,
+    2.44,
+    "Our train had exactly one rule."
+   ],
+   [
+    2.68,
+    5.03,
+    "The last passenger gets a wish."
+   ],
+   [
+    5.27,
+    7.62,
+    "My brother wanted a bigger house."
+   ],
+   [
+    7.86,
+    10.92,
+    "I wanted him to stop stealing my headphones."
+   ],
+   [
+    11.16,
+    12.79,
+    "We argued until sunrise."
+   ],
+   [
+    13.03,
+    15.38,
+    "Then we noticed the empty seat."
+   ],
+   [
+    15.62,
+    17.61,
+    "Someone else had already won."
+   ],
+   [
+    17.85,
+    20.91,
+    "I got home and took off my headphones."
+   ],
+   [
+    21.15,
+    23.86,
+    "My brother was wearing an identical pair."
+   ]
+  ],
+  "cuts": [
+   [
+    0,
+    12
+   ],
+   [
+    2.59,
+    9,
+    "WISH"
+   ],
+   [
+    5.18,
+    7
+   ],
+   [
+    7.77,
+    22
+   ],
+   [
+    11.07,
+    11
+   ],
+   [
+    12.94,
+    24
+   ],
+   [
+    15.53,
+    25
+   ],
+   [
+    17.76,
+    3
+   ],
+   [
+    21.06,
+    2
+   ],
+   [
+    25,
+    0
+   ]
+  ],
+  "duration": 25
+ },
+ {
+  "id": "home",
+  "style": 3,
+  "title": "I Gave the Train the Wrong Address",
+  "caption": "Some addresses are people. #AnimatedShort #Mystery",
+  "lines": [
+   [
+    0.09,
+    2.8,
+    "The ticket machine asked for my address."
+   ],
+   [
+    3.04,
+    4.67,
+    "I forgot the street."
+   ],
+   [
+    4.91,
+    7.62,
+    "So I typed my best friend's name."
+   ],
+   [
+    7.86,
+    9.49,
+    "The train took off."
+   ],
+   [
+    9.73,
+    12.79,
+    "We passed every house I'd ever lived in."
+   ],
+   [
+    13.03,
+    15.74,
+    "Then it stopped at an empty platform."
+   ],
+   [
+    15.98,
+    18.69,
+    "She was standing there with a suitcase."
+   ],
+   [
+    18.93,
+    21.28,
+    "She asked me how I knew."
+   ],
+   [
+    21.52,
+    23.51,
+    "She'd just moved here today."
+   ]
+  ],
+  "cuts": [
+   [
+    0,
+    9,
+    "HOME"
+   ],
+   [
+    2.95,
+    14
+   ],
+   [
+    4.82,
+    11
+   ],
+   [
+    7.77,
+    12
+   ],
+   [
+    9.64,
+    15
+   ],
+   [
+    12.94,
+    24
+   ],
+   [
+    15.89,
+    26
+   ],
+   [
+    18.84,
+    27
+   ],
+   [
+    21.43,
+    25
+   ],
+   [
+    24,
+    0
+   ]
+  ],
+  "duration": 24
+ },
+ {
+  "id": "night-school",
+  "style": 4,
+  "title": "The Strange Test at Platform Three",
+  "caption": "He had already passed the test. #AnimatedShort #Mystery",
+  "lines": [
+   [
+    0.09,
+    3.15,
+    "Our final exam was at a train station."
+   ],
+   [
+    3.39,
+    5.02,
+    "One seat. Two students."
+   ],
+   [
+    5.26,
+    6.89,
+    "The sign said choose."
+   ],
+   [
+    7.13,
+    10.55,
+    "My classmate needed that seat more than I did."
+   ],
+   [
+    10.79,
+    12.42,
+    "So I walked home."
+   ],
+   [
+    12.66,
+    15.01,
+    "The next morning my results arrived."
+   ],
+   [
+    15.25,
+    17.24,
+    "I had a perfect score."
+   ],
+   [
+    17.48,
+    18.94,
+    "So did she."
+   ],
+   [
+    19.18,
+    20.81,
+    "She walked home too."
+   ]
+  ],
+  "cuts": [
+   [
+    0,
+    25
+   ],
+   [
+    3.3,
+    24
+   ],
+   [
+    5.17,
+    9,
+    "CHOOSE"
+   ],
+   [
+    7.04,
+    26
+   ],
+   [
+    10.7,
+    23
+   ],
+   [
+    12.57,
+    1,
+    "01"
+   ],
+   [
+    15.16,
+    9,
+    "PASS"
+   ],
+   [
+    17.39,
+    27
+   ],
+   [
+    19.09,
+    13
+   ],
+   [
+    22,
+    0
+   ]
+  ],
+  "duration": 22
+ },
+ {
+  "id": "lost-and-found",
+  "style": 1,
+  "title": "I Tried to Return a Lost Memory",
+  "caption": "Some things shouldn't stay in lost and found. #AnimatedShort #Mystery",
+  "lines": [
+   [
+    0.09,
+    3.15,
+    "I found a lost memory on a train."
+   ],
+   [
+    3.39,
+    5.74,
+    "Two friends blowing out birthday candles."
+   ],
+   [
+    5.98,
+    8.33,
+    "I didn't recognize either of them."
+   ],
+   [
+    8.57,
+    11.28,
+    "I searched every window for their faces."
+   ],
+   [
+    11.52,
+    13.51,
+    "Then my brother stopped me."
+   ],
+   [
+    13.75,
+    16.46,
+    "He asked what I was looking for."
+   ],
+   [
+    16.7,
+    18.69,
+    "I showed him the memory."
+   ],
+   [
+    18.93,
+    20.39,
+    "He started laughing."
+   ],
+   [
+    20.63,
+    22.62,
+    "That's our parents, he said."
+   ],
+   [
+    22.86,
+    24.49,
+    "Long before we were born."
+   ]
+  ],
+  "cuts": [
+   [
+    0,
+    11
+   ],
+   [
+    3.3,
+    30
+   ],
+   [
+    5.89,
+    14
+   ],
+   [
+    8.48,
+    15
+   ],
+   [
+    11.43,
+    2
+   ],
+   [
+    13.66,
+    16
+   ],
+   [
+    16.61,
+    28
+   ],
+   [
+    18.84,
+    22
+   ],
+   [
+    20.54,
+    7
+   ],
+   [
+    22.77,
+    18
+   ],
+   [
+    25,
+    0
+   ]
+  ],
+  "duration": 25
+ }
+]

@@ -1,0 +1,612 @@
+{
+  "source": "stage-test.blend",
+  "source_sha256": "277dc4c4a10c07240bc812c531ed60f81a8e83768f6f993918ddb8d5fe1c9788",
+  "render_engine": "Blender Cycles CPU",
+  "width": 270,
+  "height": 480,
+  "native_fps": 30.0,
+  "first_frame": 1,
+  "last_frame": 30,
+  "frames": 30,
+  "distinct_file_hashes": 30,
+  "camera_count": 1,
+  "animated_objects": [
+    "Kuba_HeadPivot",
+    "Ola_Shoulder-1",
+    "Ola_HeadPivot",
+    "Camera",
+    "Blink",
+    "Blink.001",
+    "Blink.002",
+    "Blink.003",
+    "Speech.002"
+  ],
+  "actor_motion_objects": [
+    "Kuba_HeadPivot",
+    "Ola_Shoulder-1",
+    "Ola_HeadPivot",
+    "Blink",
+    "Blink.001",
+    "Blink.002",
+    "Blink.003",
+    "Speech.002"
+  ],
+  "camera_samples": [
+    {
+      "frame": 1,
+      "camera": "Camera",
+      "location": [
+        -4.3,
+        -9.6,
+        4.2
+      ],
+      "rotation": [
+        0.7631,
+        0.6114,
+        -0.131,
+        -0.1634
+      ]
+    },
+    {
+      "frame": 2,
+      "camera": "Camera",
+      "location": [
+        -4.2982,
+        -9.5979,
+        4.1999
+      ],
+      "rotation": [
+        0.7631,
+        0.6114,
+        -0.1309,
+        -0.1634
+      ]
+    },
+    {
+      "frame": 3,
+      "camera": "Camera",
+      "location": [
+        -4.2927,
+        -9.5916,
+        4.1994
+      ],
+      "rotation": [
+        0.7632,
+        0.6113,
+        -0.1308,
+        -0.1633
+      ]
+    },
+    {
+      "frame": 4,
+      "camera": "Camera",
+      "location": [
+        -4.2838,
+        -9.5813,
+        4.1987
+      ],
+      "rotation": [
+        0.7633,
+        0.6113,
+        -0.1307,
+        -0.1632
+      ]
+    },
+    {
+      "frame": 5,
+      "camera": "Camera",
+      "location": [
+        -4.2715,
+        -9.567,
+        4.1976
+      ],
+      "rotation": [
+        0.7635,
+        0.6112,
+        -0.1305,
+        -0.163
+      ]
+    },
+    {
+      "frame": 6,
+      "camera": "Camera",
+      "location": [
+        -4.2559,
+        -9.549,
+        4.1962
+      ],
+      "rotation": [
+        0.7637,
+        0.611,
+        -0.1302,
+        -0.1627
+      ]
+    },
+    {
+      "frame": 7,
+      "camera": "Camera",
+      "location": [
+        -4.2371,
+        -9.5273,
+        4.1945
+      ],
+      "rotation": [
+        0.764,
+        0.6109,
+        -0.1298,
+        -0.1624
+      ]
+    },
+    {
+      "frame": 8,
+      "camera": "Camera",
+      "location": [
+        -4.2153,
+        -9.5021,
+        4.1924
+      ],
+      "rotation": [
+        0.7643,
+        0.6107,
+        -0.1295,
+        -0.162
+      ]
+    },
+    {
+      "frame": 9,
+      "camera": "Camera",
+      "location": [
+        -4.1905,
+        -9.4734,
+        4.19
+      ],
+      "rotation": [
+        0.7646,
+        0.6104,
+        -0.129,
+        -0.1616
+      ]
+    },
+    {
+      "frame": 10,
+      "camera": "Camera",
+      "location": [
+        -4.1628,
+        -9.4414,
+        4.1872
+      ],
+      "rotation": [
+        0.765,
+        0.6102,
+        -0.1285,
+        -0.1611
+      ]
+    },
+    {
+      "frame": 11,
+      "camera": "Camera",
+      "location": [
+        -4.1323,
+        -9.4063,
+        4.1841
+      ],
+      "rotation": [
+        0.7654,
+        0.61,
+        -0.128,
+        -0.1606
+      ]
+    },
+    {
+      "frame": 12,
+      "camera": "Camera",
+      "location": [
+        -4.0992,
+        -9.3681,
+        4.1806
+      ],
+      "rotation": [
+        0.7658,
+        0.6097,
+        -0.1274,
+        -0.16
+      ]
+    },
+    {
+      "frame": 13,
+      "camera": "Camera",
+      "location": [
+        -4.0636,
+        -9.327,
+        4.1767
+      ],
+      "rotation": [
+        0.7663,
+        0.6094,
+        -0.1267,
+        -0.1593
+      ]
+    },
+    {
+      "frame": 14,
+      "camera": "Camera",
+      "location": [
+        -4.0255,
+        -9.283,
+        4.1724
+      ],
+      "rotation": [
+        0.7668,
+        0.6091,
+        -0.126,
+        -0.1586
+      ]
+    },
+    {
+      "frame": 15,
+      "camera": "Camera",
+      "location": [
+        -3.985,
+        -9.2364,
+        4.1678
+      ],
+      "rotation": [
+        0.7673,
+        0.6088,
+        -0.1253,
+        -0.1579
+      ]
+    },
+    {
+      "frame": 16,
+      "camera": "Camera",
+      "location": [
+        -3.9423,
+        -9.1872,
+        4.1627
+      ],
+      "rotation": [
+        0.7678,
+        0.6085,
+        -0.1245,
+        -0.1571
+      ]
+    },
+    {
+      "frame": 17,
+      "camera": "Camera",
+      "location": [
+        -3.8975,
+        -9.1356,
+        4.1572
+      ],
+      "rotation": [
+        0.7684,
+        0.6082,
+        -0.1236,
+        -0.1562
+      ]
+    },
+    {
+      "frame": 18,
+      "camera": "Camera",
+      "location": [
+        -3.8506,
+        -9.0817,
+        4.1513
+      ],
+      "rotation": [
+        0.769,
+        0.6078,
+        -0.1228,
+        -0.1553
+      ]
+    },
+    {
+      "frame": 19,
+      "camera": "Camera",
+      "location": [
+        -3.8019,
+        -9.0256,
+        4.1449
+      ],
+      "rotation": [
+        0.7696,
+        0.6075,
+        -0.1218,
+        -0.1543
+      ]
+    },
+    {
+      "frame": 20,
+      "camera": "Camera",
+      "location": [
+        -3.7513,
+        -8.9674,
+        4.1381
+      ],
+      "rotation": [
+        0.7702,
+        0.6072,
+        -0.1209,
+        -0.1533
+      ]
+    },
+    {
+      "frame": 21,
+      "camera": "Camera",
+      "location": [
+        -3.6989,
+        -8.9072,
+        4.1308
+      ],
+      "rotation": [
+        0.7708,
+        0.6068,
+        -0.1199,
+        -0.1523
+      ]
+    },
+    {
+      "frame": 22,
+      "camera": "Camera",
+      "location": [
+        -3.645,
+        -8.8453,
+        4.1231
+      ],
+      "rotation": [
+        0.7715,
+        0.6065,
+        -0.1188,
+        -0.1512
+      ]
+    },
+    {
+      "frame": 23,
+      "camera": "Camera",
+      "location": [
+        -3.5896,
+        -8.7816,
+        4.115
+      ],
+      "rotation": [
+        0.7721,
+        0.6062,
+        -0.1178,
+        -0.15
+      ]
+    },
+    {
+      "frame": 24,
+      "camera": "Camera",
+      "location": [
+        -3.5327,
+        -8.7164,
+        4.1063
+      ],
+      "rotation": [
+        0.7728,
+        0.6058,
+        -0.1167,
+        -0.1488
+      ]
+    },
+    {
+      "frame": 25,
+      "camera": "Camera",
+      "location": [
+        -3.4746,
+        -8.6497,
+        4.0972
+      ],
+      "rotation": [
+        0.7735,
+        0.6055,
+        -0.1155,
+        -0.1476
+      ]
+    },
+    {
+      "frame": 26,
+      "camera": "Camera",
+      "location": [
+        -3.4153,
+        -8.5817,
+        4.0876
+      ],
+      "rotation": [
+        0.7741,
+        0.6052,
+        -0.1144,
+        -0.1463
+      ]
+    },
+    {
+      "frame": 27,
+      "camera": "Camera",
+      "location": [
+        -3.3548,
+        -8.5124,
+        4.0774
+      ],
+      "rotation": [
+        0.7748,
+        0.6049,
+        -0.1132,
+        -0.145
+      ]
+    },
+    {
+      "frame": 28,
+      "camera": "Camera",
+      "location": [
+        -3.2934,
+        -8.4421,
+        4.0668
+      ],
+      "rotation": [
+        0.7754,
+        0.6046,
+        -0.1119,
+        -0.1436
+      ]
+    },
+    {
+      "frame": 29,
+      "camera": "Camera",
+      "location": [
+        -3.2311,
+        -8.3708,
+        4.0556
+      ],
+      "rotation": [
+        0.7761,
+        0.6043,
+        -0.1107,
+        -0.1422
+      ]
+    },
+    {
+      "frame": 30,
+      "camera": "Camera",
+      "location": [
+        -3.1681,
+        -8.2987,
+        4.044
+      ],
+      "rotation": [
+        0.7768,
+        0.6041,
+        -0.1094,
+        -0.1407
+      ]
+    }
+  ],
+  "render_time_seconds": 32.29,
+  "source_frames": [
+    {
+      "frame": 1,
+      "sha256": "c079c88ce27e35660d672fde5a61b97e027fee551a90a28a21e50aa0d926d4d3"
+    },
+    {
+      "frame": 2,
+      "sha256": "9db10d1a2bb3ea58056cacad2c045aca3cf914cfef5d9633d229a92eb0623690"
+    },
+    {
+      "frame": 3,
+      "sha256": "ab832753048106dc544cadad7a09d95cb618ad63f74e1bf8fef15d7ac0fe6086"
+    },
+    {
+      "frame": 4,
+      "sha256": "eb3b918ead2f4f76810f9216a091c49f8e18f53a565efd500bc86770af4f94fb"
+    },
+    {
+      "frame": 5,
+      "sha256": "75219f1bda026814b4cc5de1a9f5937d30dbf48e9256b998b61c509bb2703766"
+    },
+    {
+      "frame": 6,
+      "sha256": "86591d51c0dc1c5cbe7a806777017c89c103a83c049761843c39b9d885646db7"
+    },
+    {
+      "frame": 7,
+      "sha256": "72b80584808414bc1d4b56d4847a165658699a340baf46287a7ced974f719fff"
+    },
+    {
+      "frame": 8,
+      "sha256": "3a7ce738ede20a2a7c66a3d4b9e118ec345388a165a2f297808b125e8183ef02"
+    },
+    {
+      "frame": 9,
+      "sha256": "a3d9d08d65a2ea148426ec5523c4624b747d7cfff3628119089cda11c1c93a73"
+    },
+    {
+      "frame": 10,
+      "sha256": "410f840f5215490e7b1d9939a41a7a84f1ab875d01896e2eba4a1183c7fa7cd1"
+    },
+    {
+      "frame": 11,
+      "sha256": "2a6ce33e0228d1454c3fe2bba27d13b9a9fea9d712a948df6b70df5e8451ccce"
+    },
+    {
+      "frame": 12,
+      "sha256": "c1566f6da0e035811b3583b287dc8717393b797d7c67690c2299402aa69637f2"
+    },
+    {
+      "frame": 13,
+      "sha256": "9176697e41ad25536d01c58c2204f462cd14d49621bb4a1590dce151370636bf"
+    },
+    {
+      "frame": 14,
+      "sha256": "441c4e564d9f556a1a1853484b501a139e381cbefc6084a516a2421c9e356f0e"
+    },
+    {
+      "frame": 15,
+      "sha256": "589322550cd70821dec16746ff99a0cd456d22c4feb5d37374a152fa636c0946"
+    },
+    {
+      "frame": 16,
+      "sha256": "771c97cf04732925827a7eb2d4ff81ec9ece95b8a08e21bf2c95df993def9a5e"
+    },
+    {
+      "frame": 17,
+      "sha256": "5a1164a30d1a83900ead6512a5b7096e68a5a57e3b8ba4eb8d432b3dc5175854"
+    },
+    {
+      "frame": 18,
+      "sha256": "f3d3b8c04a9dc1b9da18d83876bc838ef8f3aab21ed9f55ea5068738f05f6fb0"
+    },
+    {
+      "frame": 19,
+      "sha256": "7afd050e390c2629f4a2c1042d2c183bf6ed02416e3b1ac1fbf5a270cb015188"
+    },
+    {
+      "frame": 20,
+      "sha256": "1e0359ae802b52d9837680a5df5f6480d003906d291c184d7b311dff1f85e10c"
+    },
+    {
+      "frame": 21,
+      "sha256": "393d176f2a8ad813bd59619e580196432bf1d5e5c53af5c9ccd41ba320be5aa2"
+    },
+    {
+      "frame": 22,
+      "sha256": "f5f3eb203ffb0322e89939af038b5dd5d7534046e7dff9e94ed7e0a5f6467423"
+    },
+    {
+      "frame": 23,
+      "sha256": "f73402f2a0be7976818fd0048327ef14b690d6673ffa08029defac3ca9870a85"
+    },
+    {
+      "frame": 24,
+      "sha256": "16db4e873d24932a5e63955c4b46b93f8a2f5fd5db8e8ddeaa79dabf4df83d8e"
+    },
+    {
+      "frame": 25,
+      "sha256": "18a9d39d02f7d0938723cb57135cc98ebeb44a3e0feab17a8dfb645219226c74"
+    },
+    {
+      "frame": 26,
+      "sha256": "19c3512e6a9d0f86226a358dc58d96328cd8d43f969166ed2f5a5125c6f3c305"
+    },
+    {
+      "frame": 27,
+      "sha256": "324c0e130d41fe4f0571d8c79a8a1ac8fbf68f8f643fa448da8d3b7d3d1afbc6"
+    },
+    {
+      "frame": 28,
+      "sha256": "5359e0dd06d21ded9e3955986d89990d4fe859c9b50b7f20c0434d80d7369d21"
+    },
+    {
+      "frame": 29,
+      "sha256": "6f0e2dda3181852da6d0ac44c7065337ada9a179ed1a6f08fa98e3116d2a7dbc"
+    },
+    {
+      "frame": 30,
+      "sha256": "b960df7823d38469d25bdd58e996e03bfdc36419603229c6c3d61ccadf4e3ff4"
+    }
+  ],
+  "visual_review": "pending",
+  "publication_allowed": false,
+  "technical_qc": "pass"
+}

@@ -1,0 +1,298 @@
+[
+  {
+    "id": "pl-ostatnie-miejsce-v2",
+    "title": "Ostatnie miejsce w nocnym pociągu",
+    "caption": "Zostało tylko jedno miejsce. Ceną było jedno wspomnienie. Co byś zrobił na moim miejscu? #KlockowyParadoks #HistorieRoblox #Tajemnica",
+    "style": 1,
+    "master": "ostatnie-miejsce-pl.m4a",
+    "language": "pl",
+    "duration": 34,
+    "lines": [
+      [
+        0.06,
+        1.45,
+        "W ostatnim pociągu"
+      ],
+      [
+        1.45,
+        2.95,
+        "zostało jedno miejsce."
+      ],
+      [
+        3.14,
+        4.24,
+        "A na peronie?"
+      ],
+      [
+        4.24,
+        5.5,
+        "Ja i ona."
+      ],
+      [
+        5.88,
+        6.85,
+        "Patrzę na nią,"
+      ],
+      [
+        6.85,
+        8.48,
+        "a ona się uśmiecha"
+      ],
+      [
+        8.58,
+        9.43,
+        "i mówi,"
+      ],
+      [
+        9.43,
+        10.43,
+        "żebym wsiadał."
+      ],
+      [
+        10.74,
+        11.76,
+        "No to wsiadłem."
+      ],
+      [
+        11.89,
+        13.43,
+        "Drzwi się zamknęły."
+      ],
+      [
+        13.83,
+        14.82,
+        "Dopiero wtedy"
+      ],
+      [
+        14.82,
+        15.46,
+        "zobaczyłem"
+      ],
+      [
+        15.46,
+        16.33,
+        "cenę biletu."
+      ],
+      [
+        16.52,
+        18.43,
+        "Jedno wspomnienie."
+      ],
+      [
+        18.8,
+        20.23,
+        "Chciałem sobie przypomnieć,"
+      ],
+      [
+        20.23,
+        21.33,
+        "jak miała na imię."
+      ],
+      [
+        21.57,
+        23.38,
+        "I nic."
+      ],
+      [
+        23.78,
+        25.39,
+        "Rano wróciłem do domu."
+      ],
+      [
+        25.84,
+        26.75,
+        "Na biurku"
+      ],
+      [
+        26.75,
+        28.7,
+        "leżało nasze zdjęcie."
+      ],
+      [
+        31.35,
+        32.45,
+        "To była moja"
+      ],
+      [
+        32.45,
+        33.85,
+        "bliźniaczka."
+      ]
+    ],
+    "phrases": [
+      [
+        0.06,
+        1.45,
+        "W ostatnim pociągu"
+      ],
+      [
+        1.45,
+        2.95,
+        "zostało jedno miejsce."
+      ],
+      [
+        3.14,
+        4.24,
+        "A na peronie?"
+      ],
+      [
+        4.24,
+        5.5,
+        "Ja i ona."
+      ],
+      [
+        5.88,
+        6.85,
+        "Patrzę na nią,"
+      ],
+      [
+        6.85,
+        8.48,
+        "a ona się uśmiecha"
+      ],
+      [
+        8.58,
+        9.43,
+        "i mówi,"
+      ],
+      [
+        9.43,
+        10.43,
+        "żebym wsiadał."
+      ],
+      [
+        10.74,
+        11.76,
+        "No to wsiadłem."
+      ],
+      [
+        11.89,
+        13.43,
+        "Drzwi się zamknęły."
+      ],
+      [
+        13.83,
+        14.82,
+        "Dopiero wtedy"
+      ],
+      [
+        14.82,
+        15.46,
+        "zobaczyłem"
+      ],
+      [
+        15.46,
+        16.33,
+        "cenę biletu."
+      ],
+      [
+        16.52,
+        18.43,
+        "Jedno wspomnienie."
+      ],
+      [
+        18.8,
+        20.23,
+        "Chciałem sobie przypomnieć,"
+      ],
+      [
+        20.23,
+        21.33,
+        "jak miała na imię."
+      ],
+      [
+        21.57,
+        23.38,
+        "I nic."
+      ],
+      [
+        23.78,
+        25.39,
+        "Rano wróciłem do domu."
+      ],
+      [
+        25.84,
+        26.75,
+        "Na biurku"
+      ],
+      [
+        26.75,
+        28.7,
+        "leżało nasze zdjęcie."
+      ],
+      [
+        31.35,
+        32.45,
+        "To była moja"
+      ],
+      [
+        32.45,
+        33.85,
+        "bliźniaczka."
+      ]
+    ],
+    "cuts": [
+      [
+        0,
+        24
+      ],
+      [
+        3.1,
+        25
+      ],
+      [
+        5.76,
+        26
+      ],
+      [
+        8.57,
+        27
+      ],
+      [
+        10.59,
+        6
+      ],
+      [
+        13.62,
+        14
+      ],
+      [
+        16.44,
+        9,
+        "BILET"
+      ],
+      [
+        18.55,
+        11
+      ],
+      [
+        21.41,
+        12
+      ],
+      [
+        23.6,
+        1,
+        "10"
+      ],
+      [
+        26.41,
+        28
+      ],
+      [
+        29,
+        29
+      ],
+      [
+        31.41,
+        30
+      ],
+      [
+        34,
+        0
+      ]
+    ],
+    "voice_review": "pending",
+    "visual_review": "pending",
+    "audio_source": "Ostatnie-miejsce-Astro-PL.mp4 (oryginalna ścieżka odzyskana z Biblioteki; zgodność mowy z napisami wymaga odsłuchu)"
+  }
+]

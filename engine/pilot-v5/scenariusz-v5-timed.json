@@ -1,0 +1,160 @@
+{
+  "title": "Bilet w jedną stronę",
+  "language": "pl",
+  "status": "voice_checked",
+  "characters": {
+    "Kuba": "brat, ciemnozielona bluza, ciemnobrązowe włosy",
+    "Ola": "siostra bliźniaczka, bordowa bluza, brązowe włosy",
+    "Konduktor": "granatowy mundur"
+  },
+  "scenes": [
+    {
+      "speaker": "Kuba",
+      "text": "Razem z siostrą mieliśmy wrócić z Warszawy do domu. W nocnym pociągu zostało jedno miejsce.",
+      "action": "Kuba i Ola stoją pod tablicą OSTATNIE MIEJSCE; Ola trzyma ostatni dostępny bilet.",
+      "id": "line-01",
+      "emotion": "ciekawość",
+      "camera": "plan narracyjny",
+      "mouth": "speaker-driven",
+      "voice": "mc_speech",
+      "start": 0.16,
+      "end": 5.008,
+      "take_file": "00-mc_speech.wav",
+      "take_sha256": "58681e096cfe94a1c562644e8ef846eeafad3f850755f4a4f6fcb54bd927c1c6"
+    },
+    {
+      "speaker": "Ola",
+      "text": "Kuba, wsiadaj. Jutro wrócę do domu. Noc spędzę u cioci.",
+      "action": "Ola podaje bratu ostatni bilet; Kuba waha się przed otwartymi drzwiami. Ola zostaje u cioci w Warszawie.",
+      "id": "line-02",
+      "emotion": "uspokojenie",
+      "camera": "zbliżenie na emocje",
+      "mouth": "speaker-driven",
+      "voice": "gosia",
+      "start": 5.168,
+      "end": 10.544,
+      "take_file": "01-gosia.wav",
+      "take_sha256": "05182298fa7684b5fe7a05f8c0b1c05b068b8286f003f4432109fc8f9bc78c30"
+    },
+    {
+      "speaker": "Konduktor",
+      "text": "Cena tego biletu to wszystkie wspomnienia o osobie, którą zostawiasz na peronie.",
+      "action": "Konduktor pokazuje napis na bilecie; Kuba patrzy z niedowierzaniem.",
+      "id": "line-03",
+      "emotion": "tajemniczy spokój",
+      "camera": "plan narracyjny",
+      "mouth": "speaker-driven",
+      "voice": "darkman",
+      "start": 10.704,
+      "end": 15.449,
+      "take_file": "02-darkman.wav",
+      "take_sha256": "fc0440aafaaf88aff49a394ce2b3b677ae907ca30a760d8a443d572a804beacf"
+    },
+    {
+      "speaker": "Kuba",
+      "text": "Myślałem, że to żart. Skasował mój bilet. Pociąg ruszył, a mi zakręciło się w głowie.",
+      "action": "Konduktor kasuje bilet; światła peronu przesuwają się za oknem, Kuba łapie się za głowę.",
+      "id": "line-04",
+      "emotion": "zaskoczenie",
+      "camera": "plan narracyjny",
+      "mouth": "speaker-driven",
+      "voice": "mc_speech",
+      "start": 15.609,
+      "end": 20.886,
+      "take_file": "03-mc_speech.wav",
+      "take_sha256": "748879441fd8a8c22c8a391f42addd9d9b9f261ed548e0303a6f5a94d6a65587"
+    },
+    {
+      "speaker": "Ola",
+      "text": "Kuba? To ja, Ola. Dotarłeś już do domu?",
+      "action": "O świcie Kuba dociera do domu. Telefon dzwoni, na ekranie OLA. Kuba odbiera.",
+      "id": "line-05",
+      "emotion": "troska",
+      "camera": "plan narracyjny",
+      "mouth": "speaker-driven",
+      "voice": "gosia",
+      "start": 21.046,
+      "end": 25.258,
+      "take_file": "04-gosia.wav",
+      "take_sha256": "f223eca6b83988fc84905276cddcb2b920837780fbb769264d590b8cc28704ad"
+    },
+    {
+      "speaker": "Kuba",
+      "text": "Ale kim ty jesteś? Nie znam cię.",
+      "action": "Kuba patrzy na telefon, zdezorientowany.",
+      "id": "line-06",
+      "emotion": "zdziwienie",
+      "camera": "zbliżenie na emocje",
+      "mouth": "speaker-driven",
+      "voice": "mc_speech",
+      "start": 25.418,
+      "end": 27.708,
+      "take_file": "05-mc_speech.wav",
+      "take_sha256": "884ea5f0d1224e5208bfd6792aadc6319d553d1d4e388d3b3ca97cacdb3a172b"
+    },
+    {
+      "speaker": "Kuba",
+      "text": "Na biurku stała ramka ze zdjęciem. Mama napisała: Kuba i Ola, moje dzieci.",
+      "action": "Kuba odwraca ramkę z fotografią; podpis MOJE BLIŹNIAKI pojawia się wyraźnie.",
+      "id": "line-07",
+      "emotion": "odkrycie",
+      "camera": "plan narracyjny",
+      "mouth": "speaker-driven",
+      "voice": "mc_speech",
+      "start": 27.868,
+      "end": 32.553,
+      "take_file": "06-mc_speech.wav",
+      "take_sha256": "2d2e0b833c4a6bebfd527abb6c1ba355b76e0163cfcba14c21b7962109412e31"
+    },
+    {
+      "speaker": "Kuba",
+      "text": "Wtedy zrozumiałem cenę biletu. Pociąg zabrał mi wszystkie wspomnienia o siostrze.",
+      "action": "Kuba trzyma zdjęcie, telefon wciąż dzwoni; zbliżenie na zmartwioną twarz.",
+      "id": "line-08",
+      "emotion": "smutek",
+      "camera": "zbliżenie na emocje",
+      "mouth": "speaker-driven",
+      "voice": "mc_speech",
+      "start": 32.713,
+      "end": 37.094,
+      "take_file": "07-mc_speech.wav",
+      "take_sha256": "c5c44357ea173d6a7b421d3cca98b687b250f3b43fad9bfc00e787ddcfe88cbc"
+    },
+    {
+      "speaker": "Kuba",
+      "text": "Ola wróciła po południu. Obejrzeliśmy rodzinny album. Starych wspomnień nie odzyskałem. Ale razem mogliśmy tworzyć nowe.",
+      "action": "Ola wraca bezpiecznie do domu. Bliźniaki siadają razem przy albumie i uśmiechają się.",
+      "id": "line-09",
+      "emotion": "otucha",
+      "camera": "zbliżenie na emocje",
+      "mouth": "speaker-driven",
+      "voice": "mc_speech",
+      "start": 37.254,
+      "end": 44.882,
+      "take_file": "08-mc_speech.wav",
+      "take_sha256": "01737943274eb702135892e610850b43c458d6f06cbb7d704021ab308c03f697"
+    }
+  ],
+  "series": "Klockowy Paradoks",
+  "episode": 1,
+  "episode_id": "pl-bilet-w-jedna-strone-v5",
+  "audience": "family-friendly",
+  "previous_episode": null,
+  "continuity": {
+    "before": {
+      "Kuba": "pamięta Olę",
+      "Ola": "ufa Kubie"
+    },
+    "after": {
+      "Kuba": "utracił stare wspomnienia o Oli, ale odzyskał więź przez nowe wspomnienia",
+      "Ola": "wróciła bezpiecznie do domu",
+      "bilet": "pozostał dowodem reguły pociągu"
+    },
+    "next_episode_seed": "Kuba i Ola razem odkrywają pochodzenie biletu; stan pamięci nie resetuje się bez wyjaśnienia."
+  },
+  "duration": 45.2924716553288,
+  "voice_review": "pending",
+  "visual_review": "pending",
+  "publication_allowed": false,
+  "voice_sha256": "d97e04a8fd918979414033eeb0058884eb05e690027f1f44f5929b9b72b9c5b2"
+}

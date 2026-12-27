@@ -1,0 +1,8 @@
+Klockowy Paradoks — Bilet w jedną stronę.
+Autorski scenariusz, postacie i animacja z pomocą AI. Głosy syntetyczne, nie nagrania faktycznych osób.
+Piper: pl_PL-mc_speech-medium, pl_PL-darkman-medium (zbiory CC0, baza rdh CC0).
+Piper: pl_PL-gosia-medium (dane CC0, baza hifi_tts_92 — Cori Samuel, Hi-Fi TTS reader 92, CC BY 4.0).
+Hi-Fi TTS: https://www.openslr.org/109/ ; https://creativecommons.org/licenses/by/4.0/
+Dane głosów: https://github.com/OHF-Voice/voice-datasets ; https://www.kaggle.com/datasets/czyzi0/the-mc-speech-dataset
+Model cards: https://huggingface.co/rhasspy/piper-voices/tree/main/pl/pl_PL
+Produkcja lokalna, bez płatnych API. Oryginalne efekty dźwiękowe wygenerowane lokalnie.

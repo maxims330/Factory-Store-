@@ -1,0 +1,40 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,DejaVu Sans,68,&H00FFFFFF,&H0000FFFF,&H00101010,&H78000000,-1,0,0,0,100,100,0,0,1,6,2,2,75,75,250,1
+Style: Time,DejaVu Sans,52,&H00FFFFFF,&H0000FFFF,&H00101010,&H78000000,-1,0,0,0,100,100,1,0,3,5,0,8,55,55,105,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.16,0:00:01.60,Caption,,0,0,0,,Razem z siostrą mieliśmy
+Dialogue: 0,0:00:01.60,0:00:02.70,Caption,,0,0,0,,wrócić z Warszawy do
+Dialogue: 0,0:00:02.70,0:00:04.22,Caption,,0,0,0,,domu. W nocnym pociągu
+Dialogue: 0,0:00:04.22,0:00:05.30,Caption,,0,0,0,,zostało jedno miejsce.
+Dialogue: 0,0:00:05.77,0:00:07.71,Caption,,0,0,0,,Jedź. Zostanę na noc
+Dialogue: 0,0:00:07.71,0:00:08.75,Caption,,0,0,0,,u naszej ciotki.
+Dialogue: 0,0:00:09.11,0:00:09.91,Caption,,0,0,0,,Wrócę jutro.
+Dialogue: 0,0:00:10.19,0:00:11.49,Caption,,0,0,0,,Napisz, jak dotrzesz.
+Dialogue: 0,0:00:11.82,0:00:13.20,Caption,,0,0,0,,Cena tego biletu to
+Dialogue: 0,0:00:13.20,0:00:15.14,Caption,,0,0,0,,wszystkie wspomnienia o osobie,
+Dialogue: 0,0:00:15.14,0:00:16.70,Caption,,0,0,0,,którą zostawiasz na peronie.
+Dialogue: 0,0:00:17.04,0:00:18.18,Caption,,0,0,0,,Uznałem, że to żart.
+Dialogue: 0,0:00:18.20,0:00:19.64,Caption,,0,0,0,,Konduktor skasował bilet.
+Dialogue: 0,0:00:19.64,0:00:20.70,Caption,,0,0,0,,Pociąg ruszył, a ja
+Dialogue: 0,0:00:20.70,0:00:22.12,Caption,,0,0,0,,poczułem zawrót głowy.
+Dialogue: 0,0:00:22.43,0:00:23.69,Caption,,0,0,0,,Kuba? To ja, Ola.
+Dialogue: 0,0:00:23.89,0:00:24.79,Caption,,0,0,0,,Dotarłeś już do domu?
+Dialogue: 0,0:00:25.12,0:00:26.18,Caption,,0,0,0,,Ale kim ty jesteś?
+Dialogue: 0,0:00:26.22,0:00:26.76,Caption,,0,0,0,,Nie znam cię.
+Dialogue: 0,0:00:27.04,0:00:28.60,Caption,,0,0,0,,Na biurku znalazłem zdjęcie.
+Dialogue: 0,0:00:28.88,0:00:30.16,Caption,,0,0,0,,Mama podpisała je: Kuba
+Dialogue: 0,0:00:30.16,0:00:31.62,Caption,,0,0,0,,i Ola, moje bliźniaki.
+Dialogue: 0,0:00:32.02,0:00:33.82,Caption,,0,0,0,,Wtedy zrozumiałem cenę biletu.
+Dialogue: 0,0:00:34.14,0:00:35.16,Caption,,0,0,0,,Pociąg zabrał mi wszystkie
+Dialogue: 0,0:00:35.16,0:00:36.60,Caption,,0,0,0,,wspomnienia o siostrze.
+Dialogue: 1,0:00:00.00,0:00:02.40,Time,,0,0,0,,WARSZAWA • 23:59
+Dialogue: 1,0:00:22.43,0:00:24.83,Time,,0,0,0,,NASTĘPNEGO RANKA • 06:12

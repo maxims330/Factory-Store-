@@ -1,0 +1,1632 @@
+{
+  "darkman-00-0": {
+    "expected": "Razem z siostrą mieliśmy wrócić z Warszawy do domu. W nocnym pociągu zostało jedno miejsce.",
+    "heard": "Razem z siostrą mieliśmy wrócić z Warszawy do domu.  W nocnym pociągu zostało jedno miejsce.",
+    "exact": true,
+    "duration": 5.87859410430839,
+    "confidence": 0.984,
+    "low_confidence": [],
+    "words": [
+      {
+        "word": "Razem",
+        "start": 0.0,
+        "end": 0.46,
+        "probability": 0.962
+      },
+      {
+        "word": "z",
+        "start": 0.46,
+        "end": 0.58,
+        "probability": 0.997
+      },
+      {
+        "word": "siostrą",
+        "start": 0.58,
+        "end": 1.06,
+        "probability": 0.963
+      },
+      {
+        "word": "mieliśmy",
+        "start": 1.06,
+        "end": 1.52,
+        "probability": 0.995
+      },
+      {
+        "word": "wrócić",
+        "start": 1.52,
+        "end": 1.86,
+        "probability": 0.997
+      },
+      {
+        "word": "z",
+        "start": 1.86,
+        "end": 2.02,
+        "probability": 0.99
+      },
+      {
+        "word": "Warszawy",
+        "start": 2.02,
+        "end": 2.46,
+        "probability": 0.998
+      },
+      {
+        "word": "do",
+        "start": 2.46,
+        "end": 2.6,
+        "probability": 0.996
+      },
+      {
+        "word": "domu.",
+        "start": 2.6,
+        "end": 2.86,
+        "probability": 1.0
+      },
+      {
+        "word": "W",
+        "start": 3.54,
+        "end": 3.68,
+        "probability": 0.992
+      },
+      {
+        "word": "nocnym",
+        "start": 3.68,
+        "end": 4.1,
+        "probability": 0.906
+      },
+      {
+        "word": "pociągu",
+        "start": 4.1,
+        "end": 4.52,
+        "probability": 0.995
+      },
+      {
+        "word": "zostało",
+        "start": 4.52,
+        "end": 5.0,
+        "probability": 0.985
+      },
+      {
+        "word": "jedno",
+        "start": 5.0,
+        "end": 5.26,
+        "probability": 0.992
+      },
+      {
+        "word": "miejsce.",
+        "start": 5.26,
+        "end": 5.5,
+        "probability": 0.999
+      }
+    ],
+    "sha256": "8fd0fb477abe7a741f116b3db766b971af689efcc8f3f69b0f6b21e7f00bec9d"
+  },
+  "darkman-01-0": {
+    "expected": "Jedź. Zostanę na noc u naszej ciotki. Wrócę jutro. Napisz, jak dotrzesz.",
+    "heard": "Zastanę na noc u naszej ciotki, wrócę jutro. Napisz jak doczysz.",
+    "exact": false,
+    "duration": 7.241269841269841,
+    "confidence": 0.88,
+    "low_confidence": [
+      "Zastanę",
+      "jak"
+    ],
+    "words": [
+      {
+        "word": "Zastanę",
+        "start": 0.0,
+        "end": 1.78,
+        "probability": 0.625
+      },
+      {
+        "word": "na",
+        "start": 1.78,
+        "end": 1.92,
+        "probability": 0.993
+      },
+      {
+        "word": "noc",
+        "start": 1.92,
+        "end": 2.16,
+        "probability": 0.949
+      },
+      {
+        "word": "u",
+        "start": 2.16,
+        "end": 2.36,
+        "probability": 0.992
+      },
+      {
+        "word": "naszej",
+        "start": 2.36,
+        "end": 2.54,
+        "probability": 0.996
+      },
+      {
+        "word": "ciotki,",
+        "start": 2.54,
+        "end": 3.18,
+        "probability": 0.912
+      },
+      {
+        "word": "wrócę",
+        "start": 3.94,
+        "end": 4.32,
+        "probability": 0.88
+      },
+      {
+        "word": "jutro.",
+        "start": 4.32,
+        "end": 4.76,
+        "probability": 0.998
+      },
+      {
+        "word": "Napisz",
+        "start": 5.5,
+        "end": 6.04,
+        "probability": 0.984
+      },
+      {
+        "word": "jak",
+        "start": 6.04,
+        "end": 6.52,
+        "probability": 0.6
+      },
+      {
+        "word": "doczysz.",
+        "start": 6.52,
+        "end": 7.02,
+        "probability": 0.746
+      }
+    ],
+    "sha256": "e2bb0c7d6df9e3d3fb72f2abdb41d231a097f5a9d2a5c6149d9ccd5378e0fc3b"
+  },
+  "darkman-02-0": {
+    "expected": "Cena tego biletu to wszystkie wspomnienia o osobie, którą zostawiasz na peronie.",
+    "heard": "Cena tego biletu to wszystkie wspomnienia o osobie, którą zostawiasz na peronie.",
+    "exact": true,
+    "duration": 4.744943310657597,
+    "confidence": 0.906,
+    "low_confidence": [
+      "Cena"
+    ],
+    "words": [
+      {
+        "word": "Cena",
+        "start": 0.0,
+        "end": 0.24,
+        "probability": 0.447
+      },
+      {
+        "word": "tego",
+        "start": 0.24,
+        "end": 0.54,
+        "probability": 0.989
+      },
+      {
+        "word": "biletu",
+        "start": 0.54,
+        "end": 1.0,
+        "probability": 0.991
+      },
+      {
+        "word": "to",
+        "start": 1.0,
+        "end": 1.16,
+        "probability": 0.937
+      },
+      {
+        "word": "wszystkie",
+        "start": 1.16,
+        "end": 1.5,
+        "probability": 0.987
+      },
+      {
+        "word": "wspomnienia",
+        "start": 1.5,
+        "end": 2.32,
+        "probability": 0.995
+      },
+      {
+        "word": "o",
+        "start": 2.32,
+        "end": 2.52,
+        "probability": 0.979
+      },
+      {
+        "word": "osobie,",
+        "start": 2.52,
+        "end": 2.96,
+        "probability": 0.994
+      },
+      {
+        "word": "którą",
+        "start": 3.14,
+        "end": 3.38,
+        "probability": 0.991
+      },
+      {
+        "word": "zostawiasz",
+        "start": 3.38,
+        "end": 4.02,
+        "probability": 0.832
+      },
+      {
+        "word": "na",
+        "start": 4.02,
+        "end": 4.1,
+        "probability": 0.993
+      },
+      {
+        "word": "peronie.",
+        "start": 4.1,
+        "end": 4.52,
+        "probability": 0.735
+      }
+    ],
+    "sha256": "fc0440aafaaf88aff49a394ce2b3b677ae907ca30a760d8a443d572a804beacf"
+  },
+  "darkman-03-0": {
+    "expected": "Uznałem, że to żart. Konduktor skasował bilet. Pociąg ruszył, a ja poczułem zawrót głowy.",
+    "heard": "Uznałem, że to żart. Konduktor skasował bilet, pociąg ruszył, a ja poczułem zawrót głowy.",
+    "exact": true,
+    "duration": 7.1407256235827665,
+    "confidence": 0.961,
+    "low_confidence": [],
+    "words": [
+      {
+        "word": "Uznałem,",
+        "start": 0.0,
+        "end": 0.6,
+        "probability": 0.809
+      },
+      {
+        "word": "że",
+        "start": 0.66,
+        "end": 0.74,
+        "probability": 0.997
+      },
+      {
+        "word": "to",
+        "start": 0.74,
+        "end": 0.92,
+        "probability": 0.998
+      },
+      {
+        "word": "żart.",
+        "start": 0.92,
+        "end": 1.34,
+        "probability": 0.989
+      },
+      {
+        "word": "Konduktor",
+        "start": 1.8,
+        "end": 2.52,
+        "probability": 0.839
+      },
+      {
+        "word": "skasował",
+        "start": 2.52,
+        "end": 3.12,
+        "probability": 0.985
+      },
+      {
+        "word": "bilet,",
+        "start": 3.12,
+        "end": 3.6,
+        "probability": 0.988
+      },
+      {
+        "word": "pociąg",
+        "start": 4.16,
+        "end": 4.64,
+        "probability": 0.951
+      },
+      {
+        "word": "ruszył,",
+        "start": 4.64,
+        "end": 5.16,
+        "probability": 0.984
+      },
+      {
+        "word": "a",
+        "start": 5.38,
+        "end": 5.46,
+        "probability": 0.989
+      },
+      {
+        "word": "ja",
+        "start": 5.46,
+        "end": 5.56,
+        "probability": 0.984
+      },
+      {
+        "word": "poczułem",
+        "start": 5.56,
+        "end": 6.06,
+        "probability": 0.977
+      },
+      {
+        "word": "zawrót",
+        "start": 6.06,
+        "end": 6.54,
+        "probability": 0.964
+      },
+      {
+        "word": "głowy.",
+        "start": 6.54,
+        "end": 6.9,
+        "probability": 0.997
+      }
+    ],
+    "sha256": "3c033418ca9acdb7a1d93bad423823ed2dfadb21aca73879689137630f848875"
+  },
+  "darkman-04-0": {
+    "expected": "Kuba? To ja, Ola. Dotarłeś już do domu?",
+    "heard": "Kuba, to ja, Owa, dotarłeś już do domu?",
+    "exact": false,
+    "duration": 4.492471655328798,
+    "confidence": 0.892,
+    "low_confidence": [
+      "Owa,"
+    ],
+    "words": [
+      {
+        "word": "Kuba,",
+        "start": 0.0,
+        "end": 0.4,
+        "probability": 0.804
+      },
+      {
+        "word": "to",
+        "start": 1.02,
+        "end": 1.32,
+        "probability": 0.986
+      },
+      {
+        "word": "ja,",
+        "start": 1.32,
+        "end": 1.56,
+        "probability": 0.944
+      },
+      {
+        "word": "Owa,",
+        "start": 1.78,
+        "end": 2.24,
+        "probability": 0.611
+      },
+      {
+        "word": "dotarłeś",
+        "start": 2.88,
+        "end": 3.56,
+        "probability": 0.871
+      },
+      {
+        "word": "już",
+        "start": 3.56,
+        "end": 3.74,
+        "probability": 0.928
+      },
+      {
+        "word": "do",
+        "start": 3.74,
+        "end": 3.92,
+        "probability": 0.996
+      },
+      {
+        "word": "domu?",
+        "start": 3.92,
+        "end": 4.16,
+        "probability": 1.0
+      }
+    ],
+    "sha256": "a857452168bdd792a4297c26654d2b2c9f1cf02629b985d326f58a67b99f3f6d"
+  },
+  "darkman-05-0": {
+    "expected": "Ale kim ty jesteś? Nie znam cię.",
+    "heard": "Ale kim ty jesteś?  Mnie znam cię.",
+    "exact": false,
+    "duration": 3.0481179138321997,
+    "confidence": 0.806,
+    "low_confidence": [
+      "Ale",
+      "ty",
+      "Mnie"
+    ],
+    "words": [
+      {
+        "word": "Ale",
+        "start": 0.0,
+        "end": 0.22,
+        "probability": 0.694
+      },
+      {
+        "word": "kim",
+        "start": 0.22,
+        "end": 0.48,
+        "probability": 0.983
+      },
+      {
+        "word": "ty",
+        "start": 0.48,
+        "end": 0.7,
+        "probability": 0.498
+      },
+      {
+        "word": "jesteś?",
+        "start": 0.7,
+        "end": 1.86,
+        "probability": 1.0
+      },
+      {
+        "word": "Mnie",
+        "start": 1.86,
+        "end": 2.24,
+        "probability": 0.667
+      },
+      {
+        "word": "znam",
+        "start": 2.24,
+        "end": 2.52,
+        "probability": 0.958
+      },
+      {
+        "word": "cię.",
+        "start": 2.52,
+        "end": 2.74,
+        "probability": 0.839
+      }
+    ],
+    "sha256": "157b424774e5c78999c5a7fce4f33f2828d1a45d94d477c05203115e599ab6d9"
+  },
+  "darkman-06-0": {
+    "expected": "Na biurku znalazłem zdjęcie. Mama podpisała je: Kuba i Ola, moje bliźniaki.",
+    "heard": "Na biurku znalazłem zdjęcie.  Mama podpisała je Kuba i Ola, mojej obieźniaki.",
+    "exact": false,
+    "duration": 6.580680272108843,
+    "confidence": 0.863,
+    "low_confidence": [
+      "Na",
+      "Kuba",
+      "mojej"
+    ],
+    "words": [
+      {
+        "word": "Na",
+        "start": 0.0,
+        "end": 0.22,
+        "probability": 0.665
+      },
+      {
+        "word": "biurku",
+        "start": 0.22,
+        "end": 0.7,
+        "probability": 0.972
+      },
+      {
+        "word": "znalazłem",
+        "start": 0.7,
+        "end": 1.34,
+        "probability": 0.989
+      },
+      {
+        "word": "zdjęcie.",
+        "start": 1.34,
+        "end": 2.06,
+        "probability": 0.997
+      },
+      {
+        "word": "Mama",
+        "start": 2.66,
+        "end": 3.0,
+        "probability": 0.911
+      },
+      {
+        "word": "podpisała",
+        "start": 3.0,
+        "end": 3.8,
+        "probability": 0.991
+      },
+      {
+        "word": "je",
+        "start": 3.8,
+        "end": 3.96,
+        "probability": 0.978
+      },
+      {
+        "word": "Kuba",
+        "start": 3.96,
+        "end": 4.66,
+        "probability": 0.655
+      },
+      {
+        "word": "i",
+        "start": 4.66,
+        "end": 4.86,
+        "probability": 0.979
+      },
+      {
+        "word": "Ola,",
+        "start": 4.86,
+        "end": 5.2,
+        "probability": 0.965
+      },
+      {
+        "word": "mojej",
+        "start": 5.5,
+        "end": 5.94,
+        "probability": 0.462
+      },
+      {
+        "word": "obieźniaki.",
+        "start": 5.94,
+        "end": 6.34,
+        "probability": 0.79
+      }
+    ],
+    "sha256": "1d1819bcd910393bcb34b02171a1e7b803bd58a4d0ffcb4f20528b8a6a5d6fa2"
+  },
+  "darkman-07-0": {
+    "expected": "Wtedy zrozumiałem cenę biletu. Pociąg zabrał mi wszystkie wspomnienia o siostrze.",
+    "heard": "Wtedy zrozumiałem cenę biletu, pociąg zabrał mi wszystkie wspomnienia o siostrze.",
+    "exact": true,
+    "duration": 5.539909297052154,
+    "confidence": 0.965,
+    "low_confidence": [],
+    "words": [
+      {
+        "word": "Wtedy",
+        "start": 0.0,
+        "end": 0.48,
+        "probability": 0.947
+      },
+      {
+        "word": "zrozumiałem",
+        "start": 0.48,
+        "end": 1.12,
+        "probability": 0.996
+      },
+      {
+        "word": "cenę",
+        "start": 1.12,
+        "end": 1.52,
+        "probability": 0.973
+      },
+      {
+        "word": "biletu,",
+        "start": 1.52,
+        "end": 2.0,
+        "probability": 0.985
+      },
+      {
+        "word": "pociąg",
+        "start": 2.54,
+        "end": 3.12,
+        "probability": 0.968
+      },
+      {
+        "word": "zabrał",
+        "start": 3.12,
+        "end": 3.54,
+        "probability": 0.819
+      },
+      {
+        "word": "mi",
+        "start": 3.54,
+        "end": 3.64,
+        "probability": 0.998
+      },
+      {
+        "word": "wszystkie",
+        "start": 3.64,
+        "end": 3.98,
+        "probability": 0.997
+      },
+      {
+        "word": "wspomnienia",
+        "start": 3.98,
+        "end": 4.68,
+        "probability": 0.968
+      },
+      {
+        "word": "o",
+        "start": 4.68,
+        "end": 4.82,
+        "probability": 0.998
+      },
+      {
+        "word": "siostrze.",
+        "start": 4.82,
+        "end": 5.3,
+        "probability": 0.965
+      }
+    ],
+    "sha256": "e234ff8ad8e5fcc5a34e98200b40035a83e501ea35dd3444a08c27d13c01b344"
+  },
+  "darkman-08-0": {
+    "expected": "Ola wróciła po południu. Obejrzeliśmy rodzinny album. Starych wspomnień nie odzyskałem. Ale razem mogliśmy tworzyć nowe.",
+    "heard": "Ola wróciła po południu, obejrzeliśmy rodzinne album, starych wspomnień nie odzyskałem, ale razem mogliśmy tworzyć nowa.",
+    "exact": false,
+    "duration": 9.719863945578231,
+    "confidence": 0.943,
+    "low_confidence": [],
+    "words": [
+      {
+        "word": "Ola",
+        "start": 0.0,
+        "end": 0.26,
+        "probability": 0.855
+      },
+      {
+        "word": "wróciła",
+        "start": 0.26,
+        "end": 0.76,
+        "probability": 0.989
+      },
+      {
+        "word": "po",
+        "start": 0.76,
+        "end": 0.92,
+        "probability": 0.97
+      },
+      {
+        "word": "południu,",
+        "start": 0.92,
+        "end": 1.7,
+        "probability": 0.983
+      },
+      {
+        "word": "obejrzeliśmy",
+        "start": 2.22,
+        "end": 2.98,
+        "probability": 0.951
+      },
+      {
+        "word": "rodzinne",
+        "start": 2.98,
+        "end": 3.58,
+        "probability": 0.944
+      },
+      {
+        "word": "album,",
+        "start": 3.58,
+        "end": 3.96,
+        "probability": 0.978
+      },
+      {
+        "word": "starych",
+        "start": 4.68,
+        "end": 5.24,
+        "probability": 0.923
+      },
+      {
+        "word": "wspomnień",
+        "start": 5.24,
+        "end": 5.88,
+        "probability": 0.791
+      },
+      {
+        "word": "nie",
+        "start": 5.88,
+        "end": 6.02,
+        "probability": 0.996
+      },
+      {
+        "word": "odzyskałem,",
+        "start": 6.02,
+        "end": 6.7,
+        "probability": 0.963
+      },
+      {
+        "word": "ale",
+        "start": 7.34,
+        "end": 7.68,
+        "probability": 0.992
+      },
+      {
+        "word": "razem",
+        "start": 7.68,
+        "end": 7.98,
+        "probability": 0.995
+      },
+      {
+        "word": "mogliśmy",
+        "start": 7.98,
+        "end": 8.54,
+        "probability": 0.971
+      },
+      {
+        "word": "tworzyć",
+        "start": 8.54,
+        "end": 9.12,
+        "probability": 0.995
+      },
+      {
+        "word": "nowa.",
+        "start": 9.12,
+        "end": 9.56,
+        "probability": 0.794
+      }
+    ],
+    "sha256": "364a52e7db3789e8122b704c083e32e23591cf2aa01876c263a49eb0d5de027b"
+  },
+  "gosia-01-0": {
+    "expected": "Jedź. Zostanę na noc u naszej ciotki. Wrócę jutro. Napisz, jak dotrzesz.",
+    "heard": "Jeźdź, zostanę na nocu naszej ciotki, wrócę jutro, napisz jak doczesz.",
+    "exact": false,
+    "duration": 7.098276643990929,
+    "confidence": 0.894,
+    "low_confidence": [
+      "Jeźdź,"
+    ],
+    "words": [
+      {
+        "word": "Jeźdź,",
+        "start": 0.0,
+        "end": 1.02,
+        "probability": 0.611
+      },
+      {
+        "word": "zostanę",
+        "start": 1.02,
+        "end": 1.72,
+        "probability": 0.987
+      },
+      {
+        "word": "na",
+        "start": 1.72,
+        "end": 1.84,
+        "probability": 0.996
+      },
+      {
+        "word": "nocu",
+        "start": 1.84,
+        "end": 2.12,
+        "probability": 0.878
+      },
+      {
+        "word": "naszej",
+        "start": 2.12,
+        "end": 2.38,
+        "probability": 0.998
+      },
+      {
+        "word": "ciotki,",
+        "start": 2.38,
+        "end": 3.12,
+        "probability": 0.926
+      },
+      {
+        "word": "wrócę",
+        "start": 3.94,
+        "end": 4.28,
+        "probability": 0.938
+      },
+      {
+        "word": "jutro,",
+        "start": 4.28,
+        "end": 4.78,
+        "probability": 0.998
+      },
+      {
+        "word": "napisz",
+        "start": 5.44,
+        "end": 5.92,
+        "probability": 0.879
+      },
+      {
+        "word": "jak",
+        "start": 5.92,
+        "end": 6.28,
+        "probability": 0.77
+      },
+      {
+        "word": "doczesz.",
+        "start": 6.28,
+        "end": 6.82,
+        "probability": 0.853
+      }
+    ],
+    "sha256": "3215b21e42e5c65621f617cc53dc113b6f84e9f06748570f59ee088a7439d03f"
+  },
+  "gosia-04-0": {
+    "expected": "Kuba? To ja, Ola. Dotarłeś już do domu?",
+    "heard": "Kuba, to ja, Ola, dotarłeś już do domu?",
+    "exact": true,
+    "duration": 4.2115646258503405,
+    "confidence": 0.927,
+    "low_confidence": [
+      "Kuba,"
+    ],
+    "words": [
+      {
+        "word": "Kuba,",
+        "start": 0.0,
+        "end": 0.36,
+        "probability": 0.546
+      },
+      {
+        "word": "to",
+        "start": 0.98,
+        "end": 1.2,
+        "probability": 0.996
+      },
+      {
+        "word": "ja,",
+        "start": 1.2,
+        "end": 1.42,
+        "probability": 0.992
+      },
+      {
+        "word": "Ola,",
+        "start": 1.62,
+        "end": 1.92,
+        "probability": 0.917
+      },
+      {
+        "word": "dotarłeś",
+        "start": 2.48,
+        "end": 3.22,
+        "probability": 0.975
+      },
+      {
+        "word": "już",
+        "start": 3.22,
+        "end": 3.36,
+        "probability": 0.993
+      },
+      {
+        "word": "do",
+        "start": 3.36,
+        "end": 3.6,
+        "probability": 0.998
+      },
+      {
+        "word": "domu?",
+        "start": 3.6,
+        "end": 3.86,
+        "probability": 0.999
+      }
+    ],
+    "sha256": "f223eca6b83988fc84905276cddcb2b920837780fbb769264d590b8cc28704ad"
+  },
+  "mc_speech-00-0": {
+    "expected": "Razem z siostrą mieliśmy wrócić z Warszawy do domu. W nocnym pociągu zostało jedno miejsce.",
+    "heard": "Razem z siostrą mieliśmy wrócić z Warszawy do domu.  W nocnym pociągu zostało jedno miejsce.",
+    "exact": true,
+    "duration": 4.8481179138321995,
+    "confidence": 0.978,
+    "low_confidence": [],
+    "words": [
+      {
+        "word": "Razem",
+        "start": 0.0,
+        "end": 0.32,
+        "probability": 0.97
+      },
+      {
+        "word": "z",
+        "start": 0.32,
+        "end": 0.4,
+        "probability": 0.994
+      },
+      {
+        "word": "siostrą",
+        "start": 0.4,
+        "end": 0.76,
+        "probability": 0.917
+      },
+      {
+        "word": "mieliśmy",
+        "start": 0.76,
+        "end": 1.08,
+        "probability": 0.992
+      },
+      {
+        "word": "wrócić",
+        "start": 1.08,
+        "end": 1.36,
+        "probability": 0.998
+      },
+      {
+        "word": "z",
+        "start": 1.36,
+        "end": 1.46,
+        "probability": 0.994
+      },
+      {
+        "word": "Warszawy",
+        "start": 1.46,
+        "end": 1.86,
+        "probability": 0.998
+      },
+      {
+        "word": "do",
+        "start": 1.86,
+        "end": 2.0,
+        "probability": 0.996
+      },
+      {
+        "word": "domu.",
+        "start": 2.0,
+        "end": 2.24,
+        "probability": 1.0
+      },
+      {
+        "word": "W",
+        "start": 2.68,
+        "end": 2.84,
+        "probability": 0.997
+      },
+      {
+        "word": "nocnym",
+        "start": 2.84,
+        "end": 3.16,
+        "probability": 0.862
+      },
+      {
+        "word": "pociągu",
+        "start": 3.16,
+        "end": 3.54,
+        "probability": 0.993
+      },
+      {
+        "word": "zostało",
+        "start": 3.54,
+        "end": 3.96,
+        "probability": 0.967
+      },
+      {
+        "word": "jedno",
+        "start": 3.96,
+        "end": 4.3,
+        "probability": 0.997
+      },
+      {
+        "word": "miejsce.",
+        "start": 4.3,
+        "end": 4.5,
+        "probability": 0.998
+      }
+    ],
+    "sha256": "58681e096cfe94a1c562644e8ef846eeafad3f850755f4a4f6fcb54bd927c1c6"
+  },
+  "mc_speech-01-0": {
+    "expected": "Jedź. Zostanę na noc u naszej ciotki. Wrócę jutro. Napisz, jak dotrzesz.",
+    "heard": "Jeć! Zostanę na nocu naszej ciotki, wrócę jutro. Napisz jak dotrzesz.",
+    "exact": false,
+    "duration": 5.406984126984127,
+    "confidence": 0.913,
+    "low_confidence": [],
+    "words": [
+      {
+        "word": "Jeć!",
+        "start": 0.0,
+        "end": 0.48,
+        "probability": 0.798
+      },
+      {
+        "word": "Zostanę",
+        "start": 0.8,
+        "end": 1.34,
+        "probability": 0.831
+      },
+      {
+        "word": "na",
+        "start": 1.34,
+        "end": 1.44,
+        "probability": 0.991
+      },
+      {
+        "word": "nocu",
+        "start": 1.44,
+        "end": 1.7,
+        "probability": 0.803
+      },
+      {
+        "word": "naszej",
+        "start": 1.7,
+        "end": 1.88,
+        "probability": 0.984
+      },
+      {
+        "word": "ciotki,",
+        "start": 1.88,
+        "end": 2.38,
+        "probability": 0.916
+      },
+      {
+        "word": "wrócę",
+        "start": 3.06,
+        "end": 3.36,
+        "probability": 0.978
+      },
+      {
+        "word": "jutro.",
+        "start": 3.36,
+        "end": 3.72,
+        "probability": 0.997
+      },
+      {
+        "word": "Napisz",
+        "start": 4.2,
+        "end": 4.64,
+        "probability": 0.906
+      },
+      {
+        "word": "jak",
+        "start": 4.64,
+        "end": 4.76,
+        "probability": 0.875
+      },
+      {
+        "word": "dotrzesz.",
+        "start": 4.76,
+        "end": 5.2,
+        "probability": 0.961
+      }
+    ],
+    "sha256": "391979a998b1f19916cab5f50c696e4c339b551ba11065880e25c3fb70926c6c"
+  },
+  "mc_speech-02-0": {
+    "expected": "Cena tego biletu to wszystkie wspomnienia o osobie, którą zostawiasz na peronie.",
+    "heard": "Cena tego biletu to wszystkie wspomnienia o osobie, którą zostawiasz na bronie.",
+    "exact": false,
+    "duration": 3.68031746031746,
+    "confidence": 0.901,
+    "low_confidence": [
+      "Cena",
+      "bronie."
+    ],
+    "words": [
+      {
+        "word": "Cena",
+        "start": 0.0,
+        "end": 0.2,
+        "probability": 0.592
+      },
+      {
+        "word": "tego",
+        "start": 0.2,
+        "end": 0.46,
+        "probability": 0.992
+      },
+      {
+        "word": "biletu",
+        "start": 0.46,
+        "end": 0.86,
+        "probability": 0.988
+      },
+      {
+        "word": "to",
+        "start": 0.86,
+        "end": 1.0,
+        "probability": 0.946
+      },
+      {
+        "word": "wszystkie",
+        "start": 1.0,
+        "end": 1.22,
+        "probability": 0.927
+      },
+      {
+        "word": "wspomnienia",
+        "start": 1.22,
+        "end": 1.86,
+        "probability": 0.997
+      },
+      {
+        "word": "o",
+        "start": 1.86,
+        "end": 2.0,
+        "probability": 0.877
+      },
+      {
+        "word": "osobie,",
+        "start": 2.0,
+        "end": 2.36,
+        "probability": 0.982
+      },
+      {
+        "word": "którą",
+        "start": 2.38,
+        "end": 2.58,
+        "probability": 0.945
+      },
+      {
+        "word": "zostawiasz",
+        "start": 2.58,
+        "end": 3.1,
+        "probability": 0.934
+      },
+      {
+        "word": "na",
+        "start": 3.1,
+        "end": 3.18,
+        "probability": 0.993
+      },
+      {
+        "word": "bronie.",
+        "start": 3.18,
+        "end": 3.54,
+        "probability": 0.643
+      }
+    ],
+    "sha256": "b9dda2f957b25d7834710c8f2360e545a3e21b12ff9331b79d9fc3d26acb90ce"
+  },
+  "mc_speech-03-0": {
+    "expected": "Uznałem, że to żart. Konduktor skasował bilet. Pociąg ruszył, a ja poczułem zawrót głowy.",
+    "heard": "Uznałem, że to żart. Kondoktor skasował bilet, pociąg ruszył, a ja poczułem zawrót głowy.",
+    "exact": false,
+    "duration": 5.793605442176871,
+    "confidence": 0.964,
+    "low_confidence": [],
+    "words": [
+      {
+        "word": "Uznałem,",
+        "start": 0.0,
+        "end": 0.48,
+        "probability": 0.831
+      },
+      {
+        "word": "że",
+        "start": 0.58,
+        "end": 0.7,
+        "probability": 0.999
+      },
+      {
+        "word": "to",
+        "start": 0.7,
+        "end": 0.82,
+        "probability": 0.998
+      },
+      {
+        "word": "żart.",
+        "start": 0.82,
+        "end": 1.16,
+        "probability": 0.992
+      },
+      {
+        "word": "Kondoktor",
+        "start": 1.52,
+        "end": 2.16,
+        "probability": 0.835
+      },
+      {
+        "word": "skasował",
+        "start": 2.16,
+        "end": 2.6,
+        "probability": 0.978
+      },
+      {
+        "word": "bilet,",
+        "start": 2.6,
+        "end": 2.98,
+        "probability": 0.988
+      },
+      {
+        "word": "pociąg",
+        "start": 3.48,
+        "end": 3.84,
+        "probability": 0.983
+      },
+      {
+        "word": "ruszył,",
+        "start": 3.84,
+        "end": 4.3,
+        "probability": 0.978
+      },
+      {
+        "word": "a",
+        "start": 4.44,
+        "end": 4.48,
+        "probability": 0.991
+      },
+      {
+        "word": "ja",
+        "start": 4.48,
+        "end": 4.58,
+        "probability": 0.984
+      },
+      {
+        "word": "poczułem",
+        "start": 4.58,
+        "end": 4.94,
+        "probability": 0.991
+      },
+      {
+        "word": "zawrót",
+        "start": 4.94,
+        "end": 5.3,
+        "probability": 0.948
+      },
+      {
+        "word": "głowy.",
+        "start": 5.3,
+        "end": 5.6,
+        "probability": 0.997
+      }
+    ],
+    "sha256": "89acae39168eec0db5dda96229393e3565ee2d1c327e7deae10a0d582af190fd"
+  },
+  "mc_speech-04-0": {
+    "expected": "Kuba? To ja, Ola. Dotarłeś już do domu?",
+    "heard": "Kuba? To ja, Ola. Dotarłeś już do domu?",
+    "exact": true,
+    "duration": 3.528798185941043,
+    "confidence": 0.95,
+    "low_confidence": [],
+    "words": [
+      {
+        "word": "Kuba?",
+        "start": 0.0,
+        "end": 0.28,
+        "probability": 0.82
+      },
+      {
+        "word": "To",
+        "start": 0.68,
+        "end": 1.02,
+        "probability": 0.985
+      },
+      {
+        "word": "ja,",
+        "start": 1.02,
+        "end": 1.2,
+        "probability": 0.997
+      },
+      {
+        "word": "Ola.",
+        "start": 1.46,
+        "end": 1.7,
+        "probability": 0.858
+      },
+      {
+        "word": "Dotarłeś",
+        "start": 2.32,
+        "end": 2.82,
+        "probability": 0.96
+      },
+      {
+        "word": "już",
+        "start": 2.82,
+        "end": 2.9,
+        "probability": 0.983
+      },
+      {
+        "word": "do",
+        "start": 2.9,
+        "end": 3.02,
+        "probability": 0.998
+      },
+      {
+        "word": "domu?",
+        "start": 3.02,
+        "end": 3.24,
+        "probability": 0.999
+      }
+    ],
+    "sha256": "b0e5124869c4565173e162578274e8f7f46efc9adb30bf7ef33673bc30489570"
+  },
+  "mc_speech-05-0": {
+    "expected": "Ale kim ty jesteś? Nie znam cię.",
+    "heard": "Ale kim Ty jesteś? Nie znam Cię.",
+    "exact": true,
+    "duration": 2.2899773242630386,
+    "confidence": 0.872,
+    "low_confidence": [
+      "Ty"
+    ],
+    "words": [
+      {
+        "word": "Ale",
+        "start": 0.0,
+        "end": 0.18,
+        "probability": 0.757
+      },
+      {
+        "word": "kim",
+        "start": 0.18,
+        "end": 0.32,
+        "probability": 0.988
+      },
+      {
+        "word": "Ty",
+        "start": 0.32,
+        "end": 0.48,
+        "probability": 0.499
+      },
+      {
+        "word": "jesteś?",
+        "start": 0.48,
+        "end": 1.4,
+        "probability": 0.999
+      },
+      {
+        "word": "Nie",
+        "start": 1.42,
+        "end": 1.68,
+        "probability": 0.988
+      },
+      {
+        "word": "znam",
+        "start": 1.68,
+        "end": 1.92,
+        "probability": 0.971
+      },
+      {
+        "word": "Cię.",
+        "start": 1.92,
+        "end": 2.12,
+        "probability": 0.903
+      }
+    ],
+    "sha256": "884ea5f0d1224e5208bfd6792aadc6319d553d1d4e388d3b3ca97cacdb3a172b"
+  },
+  "mc_speech-06-0": {
+    "expected": "Na biurku znalazłem zdjęcie. Mama podpisała je: Kuba i Ola, moje bliźniaki.",
+    "heard": "Na biurku znalazłem zdjęcia, mama podpisała je, Kuba i Ola, moje bliźniaki.",
+    "exact": false,
+    "duration": 5.117868480725623,
+    "confidence": 0.906,
+    "low_confidence": [],
+    "words": [
+      {
+        "word": "Na",
+        "start": 0.0,
+        "end": 0.14,
+        "probability": 0.78
+      },
+      {
+        "word": "biurku",
+        "start": 0.14,
+        "end": 0.48,
+        "probability": 0.979
+      },
+      {
+        "word": "znalazłem",
+        "start": 0.48,
+        "end": 0.9,
+        "probability": 0.991
+      },
+      {
+        "word": "zdjęcia,",
+        "start": 0.9,
+        "end": 1.38,
+        "probability": 0.75
+      },
+      {
+        "word": "mama",
+        "start": 1.72,
+        "end": 2.06,
+        "probability": 0.94
+      },
+      {
+        "word": "podpisała",
+        "start": 2.06,
+        "end": 2.68,
+        "probability": 0.987
+      },
+      {
+        "word": "je,",
+        "start": 2.68,
+        "end": 2.82,
+        "probability": 0.991
+      },
+      {
+        "word": "Kuba",
+        "start": 3.16,
+        "end": 3.48,
+        "probability": 0.785
+      },
+      {
+        "word": "i",
+        "start": 3.48,
+        "end": 3.8,
+        "probability": 0.968
+      },
+      {
+        "word": "Ola,",
+        "start": 3.8,
+        "end": 4.12,
+        "probability": 0.965
+      },
+      {
+        "word": "moje",
+        "start": 4.34,
+        "end": 4.44,
+        "probability": 0.884
+      },
+      {
+        "word": "bliźniaki.",
+        "start": 4.44,
+        "end": 4.92,
+        "probability": 0.848
+      }
+    ],
+    "sha256": "386243ad956ec281c0125fea2a915200209bd570b82477d358b4b57c20032df2"
+  },
+  "mc_speech-07-0": {
+    "expected": "Wtedy zrozumiałem cenę biletu. Pociąg zabrał mi wszystkie wspomnienia o siostrze.",
+    "heard": "Wtedy zrozumiałem cenę biletu.  Pociąg zabrał mi wszystkie wspomnienia o siostrze.",
+    "exact": true,
+    "duration": 4.381179138321995,
+    "confidence": 0.98,
+    "low_confidence": [],
+    "words": [
+      {
+        "word": "Wtedy",
+        "start": 0.0,
+        "end": 0.34,
+        "probability": 0.961
+      },
+      {
+        "word": "zrozumiałem",
+        "start": 0.34,
+        "end": 0.8,
+        "probability": 0.994
+      },
+      {
+        "word": "cenę",
+        "start": 0.8,
+        "end": 1.12,
+        "probability": 0.949
+      },
+      {
+        "word": "biletu.",
+        "start": 1.12,
+        "end": 1.52,
+        "probability": 0.993
+      },
+      {
+        "word": "Pociąg",
+        "start": 2.02,
+        "end": 2.38,
+        "probability": 0.977
+      },
+      {
+        "word": "zabrał",
+        "start": 2.38,
+        "end": 2.7,
+        "probability": 0.959
+      },
+      {
+        "word": "mi",
+        "start": 2.7,
+        "end": 2.78,
+        "probability": 0.995
+      },
+      {
+        "word": "wszystkie",
+        "start": 2.78,
+        "end": 3.02,
+        "probability": 0.995
+      },
+      {
+        "word": "wspomnienia",
+        "start": 3.02,
+        "end": 3.64,
+        "probability": 0.995
+      },
+      {
+        "word": "o",
+        "start": 3.64,
+        "end": 3.76,
+        "probability": 0.999
+      },
+      {
+        "word": "siostrze.",
+        "start": 3.76,
+        "end": 4.2,
+        "probability": 0.967
+      }
+    ],
+    "sha256": "c5c44357ea173d6a7b421d3cca98b687b250f3b43fad9bfc00e787ddcfe88cbc"
+  },
+  "mc_speech-08-0": {
+    "expected": "Ola wróciła po południu. Obejrzeliśmy rodzinny album. Starych wspomnień nie odzyskałem. Ale razem mogliśmy tworzyć nowe.",
+    "heard": "Ola wróciła po południu, obejrzeliśmy rodzinny album, starych wspomnień nie odzyskałem, ale razem mogliśmy tworzyć nowe.",
+    "exact": true,
+    "duration": 7.62875283446712,
+    "confidence": 0.966,
+    "low_confidence": [],
+    "words": [
+      {
+        "word": "Ola",
+        "start": 0.0,
+        "end": 0.22,
+        "probability": 0.883
+      },
+      {
+        "word": "wróciła",
+        "start": 0.22,
+        "end": 0.64,
+        "probability": 0.988
+      },
+      {
+        "word": "po",
+        "start": 0.64,
+        "end": 0.76,
+        "probability": 0.931
+      },
+      {
+        "word": "południu,",
+        "start": 0.76,
+        "end": 1.34,
+        "probability": 0.994
+      },
+      {
+        "word": "obejrzeliśmy",
+        "start": 1.66,
+        "end": 2.28,
+        "probability": 0.975
+      },
+      {
+        "word": "rodzinny",
+        "start": 2.28,
+        "end": 2.74,
+        "probability": 0.993
+      },
+      {
+        "word": "album,",
+        "start": 2.74,
+        "end": 3.0,
+        "probability": 0.984
+      },
+      {
+        "word": "starych",
+        "start": 3.64,
+        "end": 4.1,
+        "probability": 0.911
+      },
+      {
+        "word": "wspomnień",
+        "start": 4.1,
+        "end": 4.6,
+        "probability": 0.873
+      },
+      {
+        "word": "nie",
+        "start": 4.6,
+        "end": 4.68,
+        "probability": 0.975
+      },
+      {
+        "word": "odzyskałem,",
+        "start": 4.68,
+        "end": 5.28,
+        "probability": 0.995
+      },
+      {
+        "word": "ale",
+        "start": 5.8,
+        "end": 6.04,
+        "probability": 0.995
+      },
+      {
+        "word": "razem",
+        "start": 6.04,
+        "end": 6.26,
+        "probability": 0.993
+      },
+      {
+        "word": "mogliśmy",
+        "start": 6.26,
+        "end": 6.72,
+        "probability": 0.972
+      },
+      {
+        "word": "tworzyć",
+        "start": 6.72,
+        "end": 7.16,
+        "probability": 0.996
+      },
+      {
+        "word": "nowe.",
+        "start": 7.16,
+        "end": 7.48,
+        "probability": 0.998
+      }
+    ],
+    "sha256": "01737943274eb702135892e610850b43c458d6f06cbb7d704021ab308c03f697"
+  }
+}

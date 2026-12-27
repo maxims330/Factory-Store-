@@ -1,0 +1,13 @@
+{
+  "native_fps": 30.0,
+  "frames": 30,
+  "distinct_source_pixel_hashes": 30,
+  "duration": 1.0,
+  "width": 270,
+  "height": 480,
+  "sha256": "a860169ab2153141fb418bd3c0794aa69d263e7ac15a4fcd7d9f63d5f8ec7f7e",
+  "preview": true,
+  "visual_review": "pending",
+  "publication_allowed": false,
+  "technical_qc": "pass"
+}

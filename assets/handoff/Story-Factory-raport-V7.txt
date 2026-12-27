@@ -1,0 +1,34 @@
+STORY FACTORY V7 • RAPORT KOŃCOWY
+27.12.2026 • Klockowy Paradoks, Bilet w jedną stronę
+
+WYNIK
+- Własna oryginalna historia z jasną regułą, jej skutkiem, rozwiązaniem i zapisanym stanem ciągłości.
+- Zatwierdzony Kuba jako referencja, Ola z tej samej obsady.
+- 12 animowanych ujęć, 32.53 s, 1080 × 1920, 30 FPS, 976 klatek w pliku, 184 różnych klatek źródłowych.
+- 12 osobnych polskich kwestii, 3 głosy, 31 grup napisów, aktywne słowo podświetlane według dopasowania Whisper.
+- Wszystkie źródłowe wypowiedzi ASR zgodne po normalizacji (12/12).
+- Finalny eksport ASR: 12/12 kwestii z podobieństwem co najmniej 97%; minimalne podobieństwo 99.25%. ASR może mylić warianty słów niezależnie od jakości mowy.
+- Audio: średni poziom -16.8 dB, szczyt -1.4 dB; obraz i audio różnią się długością o 19.3 ms.
+- Pełne dekodowanie bez błędów; ponowne wygenerowanie montażu z manifestu zakończyło się pomyślnie.
+- Plansza kontrolna 12 ujęć obejrzana; kadrowanie 11. ujęcia przesunięte, aby Ola była widoczna.
+- Zero dodatkowych płatnych API. Brak automatycznej publikacji.
+
+Ograniczenia
+Źródła animacji mają 312–352 px i 12–16 unikatowych klatek na klip. Film jest skalowany i retimowany do 1080p/30 FPS. Ruch ust jest generowany, nie fonemowy. Nie twierdzimy, że osiągnięto idealne, natywne 3D 30 FPS; przyszłe ujęcia można podmienić na native MP4 o tej samej tożsamości i wyższej jakości. Nie oceniono naturalności głosów w subiektywnym teście z grupą odbiorców. Nowe ujęcia wymagają użycia narzędzia generatywnego przez agenta, lokalny montaż oraz automatyczne QC działają. 
+Kontrola środowiska zablokowała połączenie telemetryczne Microsoftu podczas wcześniejszej próby TTS/ASR. Alternatywny CTranslate2 offline zakończył kontrole źródłowe i finalne. 
+
+ASR po montażu:
+01  100.00%  Ten bilet zabrał mi wszystkie wspomnienia o siostrze.
+02  100.00%  Kuba, wsiadaj, ja przenocuję ucioci i wrócę jutro.
+03  99.25%  Cena tego biletu to wszystkie wspomnienia o osobie, którą zostawisz na peronie.
+04  100.00%  Myślałem, że to żart.
+05  100.00%  Pociąg ruszył. Nagle zakręciło mi się w głowie.
+06  100.00%  Rano już w domu zadzwonił telefon.
+07  100.00%  Braciszku, jesteś już w domu?
+08  100.00%  Kim Ty jesteś?
+09  100.00%  Na biurku znalazłem nasze wspólne zdjęcie.
+10  100.00%  Dopiero wtedy zrozumiałem cenę biletu.
+11  100.00%  Ola wróciła po południu.
+12  100.00%  Nie odzyskałem dawnych wspomnień, ale razem mogliśmy tworzyć nowe.
+
+SHA256 MP4: b9da4eacf65ef3865e4745785d198ac1d15fb0d69d6951f3f05cbb1dd1f99a4c

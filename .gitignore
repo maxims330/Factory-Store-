@@ -1,0 +1,11 @@
+.story-factory/
+__pycache__/
+*.pyc
+node_modules/
+.next/
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+*.log
+

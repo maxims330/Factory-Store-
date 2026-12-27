@@ -1,0 +1,25 @@
+# Zasada działania
+
+Program obsługuje pojedynczy host z lokalnym systemem plików i prywatnym interfejsem Next.js. Brak usługi chmurowej do renderowania. Dodatkowe konta, kredyty Plus i publiczne wdrożenie nie są potrzebne do uruchomienia istniejącego katalogu na własnym komputerze.
+
+## Kolejka i media
+
+1. `engine/stories.json` oraz `.story-factory/ideas/*.json` zawierają dane. SQLite zapisuje migawkę każdego zlecenia, dzień przyjęcia, stan i skrót znormalizowanej narracji. Transakcja BEGIN IMMEDIATE ogranicza liczbę nowych zadań do dziesięciu dziennie.
+2. `engine/ideas.py` mapuje ujęcia na istniejący katalog scen i sprawdza długość, numery, znaki, powtórki tytułu oraz podobieństwo tekstu. To mechanizm pomocniczy. Nie wykrywa wszystkich podobnych fabuł. Opcjonalne wywołanie lokalnego API wymaga uruchomionej Ollamy i wcześniej zainstalowanego modelu.
+3. `engine/intake.py` przyjmuje listę do 10 obiektów JSON ze standardowego wejścia. Obiekt posiada pola title, caption i shots. Każda z 7–22 pozycji shots zawiera scene z tabeli SCENES w ideas.py, words z 2–13 słowami narracji oraz opcjonalne sign dla tablicy w scenie 9. Użyj co najmniej sześciu różnych scen i zwykłych angielskich znaków. Walidator odrzuca m.in. skrypty zawierające znaczniki ASS lub nieprawidłowe ścieżki.
+4. `engine/factory.py` korzysta z jednej blokady flock. Po awarii procesu wznawia przerwane zadanie od początku lub ponownie weryfikuje skończony eksport. Po trzech próbach zatrzymuje zlecenie. Gdy zabraknie miejsca, sprawdź pozostałości przerwanych renderów w katalogach render-* przy wyłączonym procesie. Nie usuwaj bazy i materiałów źródłowych.
+5. `engine/night.cpp` tworzy geometrię 3D, rysuje kolejne klatki w pamięci, steruje ruchem stawów, światłem oraz kamerą i przekazuje RGB do FFmpeg. `engine/render.py` dodaje napisy i dźwięk. Dwa pierwsze odcinki wykorzystują gotowe pliki M4A. Pozostałe używają lokalnego flite. Dodanie profesjonalnej ścieżki wymaga osobnego montażu i dopasowania czasów.
+6. Kontrola jakości sprawdza format, liczbę klatek, długość, poziom dźwięku, długą ciszę, zatrzymania i czarny obraz. Poprawny katalog jest przenoszony atomowo do exports. Stan ready oznacza plik z przygotowanym dźwiękiem do końcowej oceny, draft oznacza szkic. Weryfikacja techniczna nie ocenia praw autorskich, fabuły, jakości wymowy ani możliwości monetyzacji.
+7. GET /api/jobs pokazuje produkcję. POST /api/jobs przyjmuje plan, resume, retry i pause. GET /api/media ma listę dozwolonych plików i obsługuje HTTP Range. Kontrola pochodzenia nie jest logowaniem użytkownika. Nie udostępniaj panelu publicznie bez uwierzytelnienia i kontroli dostępu. Przy wielu hostach potrzebne będą osobna trwała baza, wspólny magazyn plików, kolejka z dzierżawą i kontrola dostępu.
+
+## Wysyłka po ocenie
+
+Moduł `engine/publish.py` działa wyłącznie z terminala. Testy korzystają z imitacji odpowiedzi API. Pierwszą rzeczywistą wysyłkę trzeba zweryfikować po podłączeniu właściwego konta i uzyskaniu odpowiednich uprawnień. Nie przechowuj tokenów w Git, czacie, linkach ani w dokumentach zgody.
+
+- Dla gotowego filmu polecenie `python3 engine/publish.py youtube floor-42` generuje plik zgody w `.story-factory/approvals` bez wysyłania. Dostępny jest także cel tiktok. Skrypt nie nadpisuje istniejącej zgody. W obu przypadkach obejrzyj film, sprawdź konto i wpisz własną etykietę account powiązaną z właściwą autoryzacją. Etykieta stanowi lokalne potwierdzenie. Program nie pobiera tożsamości konta z API.
+- W przypadku YouTube zweryfikuj tytuł, opis, widoczność oraz pola madeForKids i synthetic. Ustaw je zgodnie z rzeczywistą zawartością i docelową widownią. Do zaplanowania publikacji użyj widoczności private i przyszłego publishAt w formacie ISO 8601 ze strefą czasową. Wybór public oznacza publiczną publikację. Po świadomej akceptacji ustaw approved na true.
+- Wymagany jest ważny token OAuth pobrany poza panelem, ze zgodą właściciela na zakres youtube.upload lub video.upload. Przekaż go lokalnie przez bezpieczny magazyn do zmiennej środowiskowej YOUTUBE_ACCESS_TOKEN lub TIKTOK_ACCESS_TOKEN oraz ustaw odpowiednio YOUTUBE_ACCOUNT albo TIKTOK_ACCOUNT. Moduł nie realizuje logowania ani odświeżania tokenów.
+- Świadome wywołanie z opcją `--send` po zatwierdzeniu ponawia kontrolę MP4, weryfikuje jego skrót i rezerwuje wpis outgoing w SQLite. Dla YouTube skrypt inicjuje sesję resumable i wysyła jeden plik. Dla TikToka obsługuje przekazanie do skrzynki odbiorczej tylko w ramach dopuszczonej aplikacji. Twórca sam kończy publikację w TikToku. Prototyp ogranicza rozmiar wysyłki do 64 000 000 bajtów.
+- Po niejednoznacznym wyniku połączenia nie ponawiaj wysyłki w ciemno. Sprawdź konto i rejestr outgoing. Potwierdzenie przyjęcia nie oznacza widoczności publicznej, ukończenia transkodowania ani zarobków.
+
+[Dokumentacja YouTube](https://developers.google.com/youtube/v3/docs/videos/insert) • [Wysyłka do szkiców TikToka](https://developers.tiktok.com/doc/content-posting-api-reference-upload-video/) • [Zasady udostępniania TikToka](https://developers.tiktok.com/doc/content-sharing-guidelines/)

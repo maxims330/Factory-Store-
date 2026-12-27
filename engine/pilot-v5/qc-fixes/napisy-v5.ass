@@ -1,0 +1,47 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Kuba,DejaVu Sans,60,&H00FFFFFF,&H0000FFFF,&H00101010,&H78000000,-1,0,0,0,100,100,0,0,1,6,2,2,100,100,275,1
+Style: Ola,DejaVu Sans,60,&H00D5BDFF,&H0000FFFF,&H00101010,&H78000000,-1,0,0,0,100,100,0,0,1,6,2,2,100,100,275,1
+Style: Konduktor,DejaVu Sans,60,&H006FDDFF,&H0000FFFF,&H00101010,&H78000000,-1,0,0,0,100,100,0,0,1,6,2,2,100,100,275,1
+Style: Time,DejaVu Sans,52,&H00FFFFFF,&H0000FFFF,&H00101010,&H78000000,-1,0,0,0,100,100,1,0,3,5,0,8,55,55,105,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.16,0:00:01.24,Kuba,,0,0,0,,Razem z siostrą\Nmieliśmy
+Dialogue: 0,0:00:01.24,0:00:02.16,Kuba,,0,0,0,,wrócić z Warszawy do
+Dialogue: 0,0:00:02.16,0:00:03.70,Kuba,,0,0,0,,domu. W\Nnocnym pociągu
+Dialogue: 0,0:00:03.70,0:00:04.74,Kuba,,0,0,0,,zostało jedno miejsce.
+Dialogue: 0,0:00:05.17,0:00:06.33,Ola,,0,0,0,,Kuba, wsiadaj.
+Dialogue: 0,0:00:06.91,0:00:08.33,Ola,,0,0,0,,Jutro wrócę do domu.
+Dialogue: 0,0:00:08.93,0:00:10.35,Ola,,0,0,0,,Noc spędzę u cioci.
+Dialogue: 0,0:00:10.70,0:00:11.86,Konduktor,,0,0,0,,Cena tego biletu to
+Dialogue: 0,0:00:11.86,0:00:13.74,Konduktor,,0,0,0,,wszystkie\Nwspomnienia o osobie,
+Dialogue: 0,0:00:13.84,0:00:15.30,Konduktor,,0,0,0,,którą zostawiasz\Nna peronie.
+Dialogue: 0,0:00:15.61,0:00:16.79,Kuba,,0,0,0,,Myślałem, że to żart.
+Dialogue: 0,0:00:17.13,0:00:18.29,Kuba,,0,0,0,,Skasował mój bilet.
+Dialogue: 0,0:00:18.65,0:00:19.73,Kuba,,0,0,0,,Pociąg ruszył, a mi
+Dialogue: 0,0:00:19.73,0:00:20.77,Kuba,,0,0,0,,zakręciło się w głowie.
+Dialogue: 0,0:00:21.05,0:00:23.05,Ola,,0,0,0,,Kuba? To ja, Ola.
+Dialogue: 0,0:00:23.53,0:00:24.99,Ola,,0,0,0,,Dotarłeś już do domu?
+Dialogue: 0,0:00:25.42,0:00:26.84,Kuba,,0,0,0,,Ale kim ty jesteś?
+Dialogue: 0,0:00:26.84,0:00:27.62,Kuba,,0,0,0,,Nie znam cię.
+Dialogue: 0,0:00:27.87,0:00:28.93,Kuba,,0,0,0,,Na biurku stała ramka
+Dialogue: 0,0:00:28.93,0:00:29.91,Kuba,,0,0,0,,ze zdjęciem.
+Dialogue: 0,0:00:29.91,0:00:31.51,Kuba,,0,0,0,,Mama napisała: Kuba i
+Dialogue: 0,0:00:31.51,0:00:32.41,Kuba,,0,0,0,,Ola, moje dzieci.
+Dialogue: 0,0:00:32.71,0:00:34.31,Kuba,,0,0,0,,Wtedy zrozumiałem\Ncenę biletu.
+Dialogue: 0,0:00:34.73,0:00:35.73,Kuba,,0,0,0,,Pociąg zabrał\Nmi wszystkie
+Dialogue: 0,0:00:35.73,0:00:36.99,Kuba,,0,0,0,,wspomnienia o siostrze.
+Dialogue: 0,0:00:37.25,0:00:38.67,Kuba,,0,0,0,,Ola wróciła po południu.
+Dialogue: 0,0:00:38.91,0:00:40.33,Kuba,,0,0,0,,Obejrzeliśmy\Nrodzinny album.
+Dialogue: 0,0:00:40.89,0:00:42.61,Kuba,,0,0,0,,Starych wspomnień\Nnie odzyskałem.
+Dialogue: 0,0:00:43.05,0:00:44.81,Kuba,,0,0,0,,Ale razem mogliśmy\Ntworzyć nowe.
+Dialogue: 1,0:00:00.00,0:00:02.40,Time,,0,0,0,,WARSZAWA • 23:59
+Dialogue: 1,0:00:21.05,0:00:23.45,Time,,0,0,0,,NASTĘPNEGO RANKA • 06:12
+Dialogue: 1,0:00:37.25,0:00:39.65,Time,,0,0,0,,TEGO SAMEGO DNIA • 15:10
